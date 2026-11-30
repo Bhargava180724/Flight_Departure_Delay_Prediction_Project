@@ -1,0 +1,17 @@
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/xgboost/core.py:569: UserWarning: [15:39:11] WARNING: /__w/xgboost/xgboost/src/common/error_msg.cc:62: Falling back to prediction using DMatrix due to mismatched devices. This might lead to higher memory usage and slower performance. XGBoost is running on: cuda:0, while the input data is on: cpu.
+Potential solutions:
+- Use a data structure that matches the device ordinal in the booster.
+- Set the device for booster before call to inplace_predict.
+
+This warning will only be shown once.
+
+  return func(**kwargs)
+T360 xgboost all                  ROC 0.7292 (29s)
+T360 xgboost drop_schedule        ROC 0.6356 (20s)
+T360 xgboost drop_aircraft        ROC 0.7284 (25s)
+T360 xgboost drop_airport_load    ROC 0.7205 (25s)
+T360 xgboost drop_weather         ROC 0.7147 (23s)
+T360 xgboost only_schedule        ROC 0.6937 (19s)
+T360 xgboost only_aircraft        ROC 0.5325 (5s)
+T360 xgboost only_airport_load    ROC 0.5952 (8s)
+T360 xgboost only_weather         ROC 0.5878 (12s)

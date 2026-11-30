@@ -1,0 +1,34 @@
+
+=== T30
+            model  threshold  precision  recall     f1  false_alarms  missed_late  false_alarm_rate  missed_late_rate  error_rate
+           logreg       0.33     0.7359  0.5285 0.6152         50434       125361            0.0401            0.4715      0.1155
+       pca_logreg       0.33     0.7385  0.5264 0.6147         49563       125931            0.0394            0.4736      0.1153
+    decision_tree       0.34     0.7251  0.5652 0.6352         56976       115613            0.0453            0.4348      0.1133
+         adaboost       0.46     0.7049  0.5706 0.6307         63503       114175            0.0505            0.4294      0.1167
+    random_forest       0.32     0.7192  0.5804 0.6424         60265       111577            0.0480            0.4196      0.1129
+gradient_boosting       0.33     0.7231  0.5782 0.6426         58872       112162            0.0468            0.4218      0.1123
+         catboost       0.34     0.7300  0.5878 0.6512         57809       109600            0.0460            0.4122      0.1099
+          xgboost       0.33     0.7244  0.5921 0.6516         59902       108464            0.0477            0.4079      0.1106
+         lightgbm       0.33     0.7226  0.5948 0.6525         60700       107749            0.0483            0.4052      0.1106
+saved results/error_analysis/error_rates_T30.png
+saved results/error_analysis/segment_auc_T30.png
+{'flights': 1522685, 'wrong_for_all_models': 126439, 'wrong_for_no_model': 1285530, 'wrong_for_exactly_one': 24227, 'share_wrong_for_all': 0.08303687236690452, 'share_wrong_for_none': 0.844252094162614}
+saved results/error_analysis/error_overlap_T30.png
+saved results/error_analysis/hard_flights_T30.png
+
+=== T360
+            model  threshold  precision  recall     f1  false_alarms  missed_late  false_alarm_rate  missed_late_rate  error_rate
+           logreg       0.21     0.2434  0.6291 0.3510        520050        98632            0.4138            0.3709      0.4063
+       pca_logreg       0.20     0.2375  0.6465 0.3474        551867        94008            0.4391            0.3535      0.4242
+    decision_tree       0.22     0.3211  0.5232 0.3979        294207       126771            0.2341            0.4768      0.2765
+         adaboost       0.39     0.3389  0.5133 0.4083        266267       129406            0.2119            0.4867      0.2599
+    random_forest       0.24     0.3520  0.5165 0.4187        252797       128559            0.2011            0.4835      0.2504
+gradient_boosting       0.22     0.3424  0.5314 0.4164        271421       124597            0.2160            0.4686      0.2601
+         catboost       0.24     0.3656  0.5040 0.4238        232615       131873            0.1851            0.4960      0.2394
+          xgboost       0.23     0.3608  0.5347 0.4309        251847       123732            0.2004            0.4653      0.2467
+         lightgbm       0.23     0.3625  0.5353 0.4323        250313       123561            0.1992            0.4647      0.2455
+saved results/error_analysis/error_rates_T360.png
+saved results/error_analysis/segment_auc_T360.png
+{'flights': 1522688, 'wrong_for_all_models': 181761, 'wrong_for_no_model': 678176, 'wrong_for_exactly_one': 115786, 'share_wrong_for_all': 0.11936851147444519, 'share_wrong_for_none': 0.44538080026899796}
+saved results/error_analysis/error_overlap_T360.png
+saved results/error_analysis/hard_flights_T360.png

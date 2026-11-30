@@ -1,0 +1,76 @@
+variant: tuned
+
+=== T30: 3,344,229 development flights, LATE rate 0.1943
+T30 lightgbm           [tuned] fold  7 seed 0: ROC 0.8661  PR 0.7665  lift 3.32  (1,754,119 train rows, 86s)
+T30 lightgbm           [tuned] fold  7 seed 1: ROC 0.8660  PR 0.7664  lift 3.32  (1,754,119 train rows, 50s)
+T30 lightgbm           [tuned] fold  7 seed 2: ROC 0.8659  PR 0.7664  lift 3.32  (1,754,119 train rows, 42s)
+T30 random_forest      [tuned] fold  7 seed 0: ROC 0.8577  PR 0.7551  lift 3.27  (1,000,000 train rows, 263s)
+T30 random_forest      [tuned] fold  7 seed 1: ROC 0.8577  PR 0.7551  lift 3.27  (1,000,000 train rows, 266s)
+T30 random_forest      [tuned] fold  7 seed 2: ROC 0.8573  PR 0.7545  lift 3.27  (1,000,000 train rows, 286s)
+T30 lightgbm           [tuned] fold  8 seed 0: ROC 0.8600  PR 0.7437  lift 3.57  (2,076,332 train rows, 51s)
+T30 lightgbm           [tuned] fold  8 seed 1: ROC 0.8600  PR 0.7435  lift 3.57  (2,076,332 train rows, 50s)
+T30 lightgbm           [tuned] fold  8 seed 2: ROC 0.8600  PR 0.7437  lift 3.57  (2,076,332 train rows, 50s)
+T30 random_forest      [tuned] fold  8 seed 0: ROC 0.8501  PR 0.7284  lift 3.49  (1,000,000 train rows, 267s)
+T30 random_forest      [tuned] fold  8 seed 1: ROC 0.8508  PR 0.7287  lift 3.49  (1,000,000 train rows, 282s)
+T30 random_forest      [tuned] fold  8 seed 2: ROC 0.8506  PR 0.7287  lift 3.49  (1,000,000 train rows, 273s)
+T30 lightgbm           [tuned] fold  9 seed 0: ROC 0.8430  PR 0.6516  lift 4.80  (2,394,269 train rows, 59s)
+T30 lightgbm           [tuned] fold  9 seed 1: ROC 0.8427  PR 0.6511  lift 4.79  (2,394,269 train rows, 58s)
+T30 lightgbm           [tuned] fold  9 seed 2: ROC 0.8431  PR 0.6515  lift 4.80  (2,394,269 train rows, 56s)
+T30 random_forest      [tuned] fold  9 seed 0: ROC 0.8318  PR 0.6365  lift 4.69  (1,000,000 train rows, 266s)
+T30 random_forest      [tuned] fold  9 seed 1: ROC 0.8319  PR 0.6360  lift 4.68  (1,000,000 train rows, 275s)
+T30 random_forest      [tuned] fold  9 seed 2: ROC 0.8316  PR 0.6361  lift 4.68  (1,000,000 train rows, 305s)
+T30 lightgbm           [tuned] fold 10 seed 0: ROC 0.8388  PR 0.6447  lift 4.87  (2,685,514 train rows, 61s)
+T30 lightgbm           [tuned] fold 10 seed 1: ROC 0.8387  PR 0.6449  lift 4.87  (2,685,514 train rows, 64s)
+T30 lightgbm           [tuned] fold 10 seed 2: ROC 0.8390  PR 0.6451  lift 4.87  (2,685,514 train rows, 64s)
+T30 random_forest      [tuned] fold 10 seed 0: ROC 0.8296  PR 0.6311  lift 4.77  (1,000,000 train rows, 267s)
+T30 random_forest      [tuned] fold 10 seed 1: ROC 0.8295  PR 0.6310  lift 4.77  (1,000,000 train rows, 266s)
+T30 random_forest      [tuned] fold 10 seed 2: ROC 0.8292  PR 0.6303  lift 4.76  (1,000,000 train rows, 307s)
+T30 lightgbm           [tuned] fold 11 seed 0: ROC 0.8563  PR 0.6903  lift 4.37  (2,991,341 train rows, 88s)
+T30 lightgbm           [tuned] fold 11 seed 1: ROC 0.8563  PR 0.6907  lift 4.37  (2,991,341 train rows, 67s)
+T30 lightgbm           [tuned] fold 11 seed 2: ROC 0.8562  PR 0.6904  lift 4.37  (2,991,341 train rows, 91s)
+T30 random_forest      [tuned] fold 11 seed 0: ROC 0.8463  PR 0.6744  lift 4.27  (1,000,000 train rows, 274s)
+T30 random_forest      [tuned] fold 11 seed 1: ROC 0.8468  PR 0.6752  lift 4.28  (1,000,000 train rows, 286s)
+T30 random_forest      [tuned] fold 11 seed 2: ROC 0.8464  PR 0.6749  lift 4.27  (1,000,000 train rows, 298s)
+
+checkpoint         model variant         roc_auc          pr_auc         pr_lift  runs
+       T30      lightgbm   tuned 0.8528 +/- 0.0107 0.6994 +/- 0.0503 4.1850 +/- 0.6562    15
+       T30 random_forest   tuned 0.8432 +/- 0.0113 0.6851 +/- 0.0512 4.0970 +/- 0.6327    15
+variant: tuned
+
+=== T360: 3,344,247 development flights, LATE rate 0.1943
+T360 lightgbm           [tuned] fold  7 seed 0: ROC 0.7432  PR 0.5081  lift 2.20  (1,754,133 train rows, 79s)
+T360 lightgbm           [tuned] fold  7 seed 1: ROC 0.7431  PR 0.5069  lift 2.20  (1,754,133 train rows, 103s)
+T360 lightgbm           [tuned] fold  7 seed 2: ROC 0.7431  PR 0.5077  lift 2.20  (1,754,133 train rows, 56s)
+T360 random_forest      [tuned] fold  7 seed 0: ROC 0.7324  PR 0.4947  lift 2.14  (1,000,000 train rows, 310s)
+T360 random_forest      [tuned] fold  7 seed 1: ROC 0.7319  PR 0.4948  lift 2.14  (1,000,000 train rows, 350s)
+T360 random_forest      [tuned] fold  7 seed 2: ROC 0.7320  PR 0.4943  lift 2.14  (1,000,000 train rows, 309s)
+T360 lightgbm           [tuned] fold  8 seed 0: ROC 0.7369  PR 0.4831  lift 2.32  (2,076,348 train rows, 100s)
+T360 lightgbm           [tuned] fold  8 seed 1: ROC 0.7367  PR 0.4828  lift 2.32  (2,076,348 train rows, 105s)
+T360 lightgbm           [tuned] fold  8 seed 2: ROC 0.7365  PR 0.4822  lift 2.31  (2,076,348 train rows, 62s)
+T360 random_forest      [tuned] fold  8 seed 0: ROC 0.7250  PR 0.4636  lift 2.22  (1,000,000 train rows, 296s)
+T360 random_forest      [tuned] fold  8 seed 1: ROC 0.7253  PR 0.4645  lift 2.23  (1,000,000 train rows, 323s)
+T360 random_forest      [tuned] fold  8 seed 2: ROC 0.7249  PR 0.4639  lift 2.22  (1,000,000 train rows, 321s)
+T360 lightgbm           [tuned] fold  9 seed 0: ROC 0.7259  PR 0.3702  lift 2.73  (2,394,285 train rows, 74s)
+T360 lightgbm           [tuned] fold  9 seed 1: ROC 0.7255  PR 0.3697  lift 2.72  (2,394,285 train rows, 74s)
+T360 lightgbm           [tuned] fold  9 seed 2: ROC 0.7259  PR 0.3697  lift 2.72  (2,394,285 train rows, 71s)
+T360 random_forest      [tuned] fold  9 seed 0: ROC 0.7122  PR 0.3549  lift 2.61  (1,000,000 train rows, 349s)
+T360 random_forest      [tuned] fold  9 seed 1: ROC 0.7120  PR 0.3545  lift 2.61  (1,000,000 train rows, 303s)
+T360 random_forest      [tuned] fold  9 seed 2: ROC 0.7124  PR 0.3554  lift 2.62  (1,000,000 train rows, 303s)
+T360 lightgbm           [tuned] fold 10 seed 0: ROC 0.7189  PR 0.3687  lift 2.78  (2,685,530 train rows, 79s)
+T360 lightgbm           [tuned] fold 10 seed 1: ROC 0.7190  PR 0.3686  lift 2.78  (2,685,530 train rows, 73s)
+T360 lightgbm           [tuned] fold 10 seed 2: ROC 0.7191  PR 0.3689  lift 2.79  (2,685,530 train rows, 70s)
+T360 random_forest      [tuned] fold 10 seed 0: ROC 0.7021  PR 0.3447  lift 2.60  (1,000,000 train rows, 304s)
+T360 random_forest      [tuned] fold 10 seed 1: ROC 0.7030  PR 0.3443  lift 2.60  (1,000,000 train rows, 303s)
+T360 random_forest      [tuned] fold 10 seed 2: ROC 0.7009  PR 0.3433  lift 2.59  (1,000,000 train rows, 294s)
+T360 lightgbm           [tuned] fold 11 seed 0: ROC 0.7295  PR 0.4079  lift 2.58  (2,991,357 train rows, 76s)
+T360 lightgbm           [tuned] fold 11 seed 1: ROC 0.7293  PR 0.4080  lift 2.58  (2,991,357 train rows, 79s)
+T360 lightgbm           [tuned] fold 11 seed 2: ROC 0.7294  PR 0.4079  lift 2.58  (2,991,357 train rows, 99s)
+T360 random_forest      [tuned] fold 11 seed 0: ROC 0.7114  PR 0.3879  lift 2.46  (1,000,000 train rows, 290s)
+T360 random_forest      [tuned] fold 11 seed 1: ROC 0.7111  PR 0.3878  lift 2.46  (1,000,000 train rows, 268s)
+T360 random_forest      [tuned] fold 11 seed 2: ROC 0.7122  PR 0.3893  lift 2.47  (1,000,000 train rows, 270s)
+
+checkpoint         model variant         roc_auc          pr_auc         pr_lift  runs
+       T30      lightgbm   tuned 0.8528 +/- 0.0107 0.6994 +/- 0.0503 4.1850 +/- 0.6562    15
+       T30 random_forest   tuned 0.8432 +/- 0.0113 0.6851 +/- 0.0512 4.0970 +/- 0.6327    15
+      T360      lightgbm   tuned 0.7308 +/- 0.0087 0.4274 +/- 0.0597 2.5209 +/- 0.2364    15
+      T360 random_forest   tuned 0.7166 +/- 0.0111 0.4092 +/- 0.0620 2.4077 +/- 0.1991    15

@@ -1,0 +1,120 @@
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T30 lightgbm           fold  7: Brier raw 0.1006 iso 0.1007 platt 0.1007
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T30 catboost           fold  7: Brier raw 0.1009 iso 0.1009 platt 0.1009
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/xgboost/core.py:569: UserWarning: [17:57:24] WARNING: /__w/xgboost/xgboost/src/common/error_msg.cc:62: Falling back to prediction using DMatrix due to mismatched devices. This might lead to higher memory usage and slower performance. XGBoost is running on: cuda:0, while the input data is on: cpu.
+Potential solutions:
+- Use a data structure that matches the device ordinal in the booster.
+- Set the device for booster before call to inplace_predict.
+
+This warning will only be shown once.
+
+  return func(**kwargs)
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T30 xgboost            fold  7: Brier raw 0.1008 iso 0.1008 platt 0.1009
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T30 lightgbm           fold  8: Brier raw 0.0959 iso 0.0957 platt 0.0957
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T30 catboost           fold  8: Brier raw 0.0961 iso 0.0960 platt 0.0960
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T30 xgboost            fold  8: Brier raw 0.0961 iso 0.0960 platt 0.0959
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T30 lightgbm           fold  9: Brier raw 0.0741 iso 0.0740 platt 0.0740
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T30 catboost           fold  9: Brier raw 0.0743 iso 0.0741 platt 0.0742
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T30 xgboost            fold  9: Brier raw 0.0741 iso 0.0740 platt 0.0740
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T30 lightgbm           fold 10: Brier raw 0.0731 iso 0.0723 platt 0.0723
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T30 catboost           fold 10: Brier raw 0.0734 iso 0.0724 platt 0.0724
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T30 xgboost            fold 10: Brier raw 0.0731 iso 0.0723 platt 0.0723
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T30 lightgbm           fold 11: Brier raw 0.0796 iso 0.0796 platt 0.0796
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T30 catboost           fold 11: Brier raw 0.0796 iso 0.0797 platt 0.0796
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T30 xgboost            fold 11: Brier raw 0.0797 iso 0.0797 platt 0.0797
+saved results/analysis/calibration_T30.png
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T360 lightgbm           fold  7: Brier raw 0.1548 iso 0.1554 platt 0.1555
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T360 xgboost            fold  7: Brier raw 0.1536 iso 0.1544 platt 0.1544
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T360 catboost           fold  7: Brier raw 0.1546 iso 0.1552 platt 0.1552
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T360 lightgbm           fold  8: Brier raw 0.1432 iso 0.1417 platt 0.1418
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T360 xgboost            fold  8: Brier raw 0.1431 iso 0.1419 platt 0.1420
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T360 catboost           fold  8: Brier raw 0.1437 iso 0.1427 platt 0.1427
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T360 lightgbm           fold  9: Brier raw 0.1100 iso 0.1083 platt 0.1085
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T360 xgboost            fold  9: Brier raw 0.1097 iso 0.1080 platt 0.1082
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T360 catboost           fold  9: Brier raw 0.1115 iso 0.1095 platt 0.1097
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T360 lightgbm           fold 10: Brier raw 0.1064 iso 0.1021 platt 0.1022
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T360 xgboost            fold 10: Brier raw 0.1062 iso 0.1022 platt 0.1023
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T360 catboost           fold 10: Brier raw 0.1079 iso 0.1030 platt 0.1031
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T360 lightgbm           fold 11: Brier raw 0.1159 iso 0.1161 platt 0.1161
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T360 xgboost            fold 11: Brier raw 0.1159 iso 0.1163 platt 0.1162
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T360 catboost           fold 11: Brier raw 0.1165 iso 0.1169 platt 0.1168
+saved results/analysis/calibration_T360.png
+
+checkpoint    model   method  brier    ece  roc_auc  pr_auc
+       T30 catboost isotonic 0.0846 0.0078   0.8495  0.6887
+       T30 catboost    platt 0.0846 0.0080   0.8496  0.6937
+       T30 catboost      raw 0.0849 0.0143   0.8496  0.6937
+       T30 lightgbm isotonic 0.0844 0.0072   0.8497  0.6903
+       T30 lightgbm    platt 0.0844 0.0081   0.8497  0.6952
+       T30 lightgbm      raw 0.0847 0.0133   0.8497  0.6952
+       T30  xgboost isotonic 0.0846 0.0072   0.8492  0.6911
+       T30  xgboost    platt 0.0846 0.0077   0.8492  0.6946
+       T30  xgboost      raw 0.0847 0.0136   0.8492  0.6946
+      T360 catboost isotonic 0.1255 0.0235   0.7151  0.3990
+      T360 catboost    platt 0.1255 0.0235   0.7152  0.4045
+      T360 catboost      raw 0.1268 0.0367   0.7152  0.4045
+      T360 lightgbm isotonic 0.1247 0.0220   0.7204  0.4058
+      T360 lightgbm    platt 0.1248 0.0219   0.7205  0.4116
+      T360 lightgbm      raw 0.1260 0.0343   0.7205  0.4116
+      T360  xgboost isotonic 0.1246 0.0215   0.7204  0.4084
+      T360  xgboost    platt 0.1246 0.0218   0.7205  0.4124
+      T360  xgboost      raw 0.1257 0.0327   0.7205  0.4124

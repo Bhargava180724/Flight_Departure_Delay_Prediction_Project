@@ -1,0 +1,40 @@
+T30 lightgbm           fold  7: 118s
+T30 catboost           fold  7: 156s
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/xgboost/core.py:569: UserWarning: [17:08:27] WARNING: /__w/xgboost/xgboost/src/common/error_msg.cc:62: Falling back to prediction using DMatrix due to mismatched devices. This might lead to higher memory usage and slower performance. XGBoost is running on: cuda:0, while the input data is on: cpu.
+Potential solutions:
+- Use a data structure that matches the device ordinal in the booster.
+- Set the device for booster before call to inplace_predict.
+
+This warning will only be shown once.
+
+  return func(**kwargs)
+T30 xgboost            fold  7: 23s
+T30 lightgbm           fold  8: 93s
+T30 catboost           fold  8: 171s
+T30 xgboost            fold  8: 23s
+T30 lightgbm           fold  9: 112s
+T30 catboost           fold  9: 244s
+T30 xgboost            fold  9: 28s
+T30 lightgbm           fold 10: 282s
+T30 catboost           fold 10: 222s
+T30 xgboost            fold 10: 27s
+T30 lightgbm           fold 11: 105s
+T30 catboost           fold 11: 246s
+T30 xgboost            fold 11: 29s
+saved results/analysis/oof_T30.parquet models: ['lightgbm', 'catboost', 'xgboost']
+T360 lightgbm           fold  7: 79s
+T360 xgboost            fold  7: 16s
+T360 catboost           fold  7: 63s
+T360 lightgbm           fold  8: 95s
+T360 xgboost            fold  8: 18s
+T360 catboost           fold  8: 72s
+T360 lightgbm           fold  9: 97s
+T360 xgboost            fold  9: 20s
+T360 catboost           fold  9: 82s
+T360 lightgbm           fold 10: 110s
+T360 xgboost            fold 10: 22s
+T360 catboost           fold 10: 93s
+T360 lightgbm           fold 11: 105s
+T360 xgboost            fold 11: 23s
+T360 catboost           fold 11: 103s
+saved results/analysis/oof_T360.parquet models: ['lightgbm', 'xgboost', 'catboost']

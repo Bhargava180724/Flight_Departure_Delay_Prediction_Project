@@ -1,0 +1,16 @@
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T30 logreg fold 7: 19s
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T30 logreg fold 8: 17s
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T30 logreg fold 9: 19s
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T30 logreg fold 10: 27s
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T30 logreg fold 11: 29s
+saved /home/user35/ml_project/Flight_Departure_Delay_Prediction/results/analysis/oof_models/T30_logreg.parquet

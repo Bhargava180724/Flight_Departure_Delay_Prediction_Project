@@ -1,0 +1,14 @@
+{
+  "model": "gradient_boosting",
+  "checkpoint": "T360",
+  "n_trials": 40,
+  "trial": 34,
+  "roc_auc": 0.7337854284252314,
+  "pr_auc": 0.5196145617755138,
+  "params": {
+    "n_estimators": 296,
+    "learning_rate": 0.027691090851841352,
+    "max_depth": 6,
+    "subsample": 0.6685758036870231
+  }
+}

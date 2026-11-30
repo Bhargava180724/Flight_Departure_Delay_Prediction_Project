@@ -1,0 +1,25 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.16, pytest-9.2.0, pluggy-1.7.0 -- /home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/bin/python
+cachedir: .pytest_cache
+rootdir: /home/user35/ml_project/Flight_Departure_Delay_Prediction
+collecting ... collected 11 items
+
+tests/test_phase1.py::test_dev_only PASSED                               [  9%]
+tests/test_phase1.py::test_final_has_test_but_no_gap PASSED              [ 18%]
+tests/test_phase1.py::test_feature_groups_cover_whitelist PASSED         [ 27%]
+tests/test_phase1.py::test_whitelist_has_no_non_inputs PASSED            [ 36%]
+tests/test_phase1.py::test_Xy_rejects_non_inputs PASSED                  [ 45%]
+tests/test_phase1.py::test_folds_are_forward_chaining PASSED             [ 54%]
+tests/test_phase1.py::test_subsample_is_reproducible PASSED              [ 63%]
+tests/test_phase1.py::test_every_configured_model_builds PASSED          [ 72%]
+tests/test_phase1.py::test_preprocessing_learns_from_training_rows_only PASSED [ 81%]
+tests/test_phase1.py::test_variants_keep_runs_apart PASSED               [ 90%]
+tests/test_phase1.py::test_majority_baseline PASSED                      [100%]
+
+=============================== warnings summary ===============================
+tests/test_phase1.py::test_preprocessing_learns_from_training_rows_only
+  /home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+    opt_res = optimize.minimize(
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+======================== 11 passed, 1 warning in 8.91s =========================

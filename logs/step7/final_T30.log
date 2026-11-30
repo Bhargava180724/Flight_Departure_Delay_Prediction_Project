@@ -1,0 +1,88 @@
+choices written to results/final/choices_T30.json
+
+=== T30: train on 3,344,229 development flights, test 230,302 flights, LATE rate 0.2403
+T30 majority           seed 0: ROC 0.5000 PR 0.2403 lift 1.00 Brier 0.1847 (0s)
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T30 logreg             seed 0: ROC 0.8380 PR 0.7242 lift 3.01 Brier 0.1125 (21s)
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T30 logreg             seed 1: ROC 0.8380 PR 0.7242 lift 3.01 Brier 0.1125 (20s)
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T30 logreg             seed 2: ROC 0.8380 PR 0.7242 lift 3.01 Brier 0.1125 (20s)
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T30 pca_logreg         seed 0: ROC 0.8362 PR 0.7215 lift 3.00 Brier 0.1128 (18s)
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T30 pca_logreg         seed 1: ROC 0.8362 PR 0.7215 lift 3.00 Brier 0.1128 (18s)
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T30 pca_logreg         seed 2: ROC 0.8362 PR 0.7215 lift 3.00 Brier 0.1128 (19s)
+T30 decision_tree      seed 0: ROC 0.8576 PR 0.7536 lift 3.14 Brier 0.1057 (46s)
+T30 decision_tree      seed 1: ROC 0.8574 PR 0.7535 lift 3.14 Brier 0.1058 (57s)
+T30 decision_tree      seed 2: ROC 0.8577 PR 0.7539 lift 3.14 Brier 0.1057 (50s)
+T30 random_forest      seed 0: ROC 0.8666 PR 0.7675 lift 3.19 Brier 0.1036 (189s)
+T30 random_forest      seed 1: ROC 0.8668 PR 0.7679 lift 3.20 Brier 0.1036 (200s)
+T30 random_forest      seed 2: ROC 0.8673 PR 0.7683 lift 3.20 Brier 0.1035 (335s)
+T30 adaboost           seed 0: ROC 0.8589 PR 0.7543 lift 3.14 Brier 0.1629 (657s)
+T30 adaboost           seed 1: ROC 0.8578 PR 0.7526 lift 3.13 Brier 0.1663 (448s)
+T30 adaboost           seed 2: ROC 0.8585 PR 0.7538 lift 3.14 Brier 0.1614 (446s)
+T30 gradient_boosting  seed 0: ROC 0.8663 PR 0.7674 lift 3.19 Brier 0.1042 (694s)
+T30 gradient_boosting  seed 1: ROC 0.8665 PR 0.7684 lift 3.20 Brier 0.1035 (725s)
+T30 gradient_boosting  seed 2: ROC 0.8664 PR 0.7680 lift 3.20 Brier 0.1039 (774s)
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/xgboost/core.py:569: UserWarning: [20:58:10] WARNING: /__w/xgboost/xgboost/src/common/error_msg.cc:62: Falling back to prediction using DMatrix due to mismatched devices. This might lead to higher memory usage and slower performance. XGBoost is running on: cuda:0, while the input data is on: cpu.
+Potential solutions:
+- Use a data structure that matches the device ordinal in the booster.
+- Set the device for booster before call to inplace_predict.
+
+This warning will only be shown once.
+
+  return func(**kwargs)
+T30 xgboost            seed 0: ROC 0.8735 PR 0.7793 lift 3.24 Brier 0.1013 (31s)
+T30 xgboost            seed 1: ROC 0.8734 PR 0.7792 lift 3.24 Brier 0.1013 (31s)
+T30 xgboost            seed 2: ROC 0.8736 PR 0.7795 lift 3.24 Brier 0.1013 (31s)
+choices written to results/final/choices_T30.json
+
+=== T30: train on 3,344,229 development flights, test 230,302 flights, LATE rate 0.2403
+T30 majority           seed 0: ROC 0.5000 PR 0.2403 lift 1.00 Brier 0.1847 (nans)
+T30 logreg             seed 0: ROC 0.8380 PR 0.7242 lift 3.01 Brier 0.1125 (nans)
+T30 logreg             seed 1: ROC 0.8380 PR 0.7242 lift 3.01 Brier 0.1125 (nans)
+T30 logreg             seed 2: ROC 0.8380 PR 0.7242 lift 3.01 Brier 0.1125 (nans)
+T30 pca_logreg         seed 0: ROC 0.8362 PR 0.7215 lift 3.00 Brier 0.1128 (nans)
+T30 pca_logreg         seed 1: ROC 0.8362 PR 0.7215 lift 3.00 Brier 0.1128 (nans)
+T30 pca_logreg         seed 2: ROC 0.8362 PR 0.7215 lift 3.00 Brier 0.1128 (nans)
+T30 decision_tree      seed 0: ROC 0.8576 PR 0.7536 lift 3.14 Brier 0.1057 (nans)
+T30 decision_tree      seed 1: ROC 0.8574 PR 0.7535 lift 3.14 Brier 0.1058 (nans)
+T30 decision_tree      seed 2: ROC 0.8577 PR 0.7539 lift 3.14 Brier 0.1057 (nans)
+T30 random_forest      seed 0: ROC 0.8666 PR 0.7675 lift 3.19 Brier 0.1036 (nans)
+T30 random_forest      seed 1: ROC 0.8668 PR 0.7679 lift 3.20 Brier 0.1036 (nans)
+T30 random_forest      seed 2: ROC 0.8673 PR 0.7683 lift 3.20 Brier 0.1035 (nans)
+T30 adaboost           seed 0: ROC 0.8589 PR 0.7543 lift 3.14 Brier 0.1629 (nans)
+T30 adaboost           seed 1: ROC 0.8578 PR 0.7526 lift 3.13 Brier 0.1663 (nans)
+T30 adaboost           seed 2: ROC 0.8585 PR 0.7538 lift 3.14 Brier 0.1614 (nans)
+T30 gradient_boosting  seed 0: ROC 0.8663 PR 0.7674 lift 3.19 Brier 0.1042 (nans)
+T30 gradient_boosting  seed 1: ROC 0.8665 PR 0.7684 lift 3.20 Brier 0.1035 (nans)
+T30 gradient_boosting  seed 2: ROC 0.8664 PR 0.7680 lift 3.20 Brier 0.1039 (nans)
+T30 xgboost            seed 0: ROC 0.8735 PR 0.7793 lift 3.24 Brier 0.1013 (nans)
+T30 xgboost            seed 1: ROC 0.8734 PR 0.7792 lift 3.24 Brier 0.1013 (nans)
+T30 xgboost            seed 2: ROC 0.8736 PR 0.7795 lift 3.24 Brier 0.1013 (nans)
+T30 lightgbm           seed 0: ROC 0.8736 PR 0.7796 lift 3.24 Brier 0.1011 (113s)
+T30 lightgbm           seed 1: ROC 0.8736 PR 0.7793 lift 3.24 Brier 0.1011 (113s)
+T30 lightgbm           seed 2: ROC 0.8736 PR 0.7796 lift 3.24 Brier 0.1011 (116s)
+T30 catboost           seed 0: ROC 0.8729 PR 0.7782 lift 3.24 Brier 0.1016 (276s)
+T30 catboost           seed 1: ROC 0.8729 PR 0.7782 lift 3.24 Brier 0.1016 (272s)
+T30 catboost           seed 2: ROC 0.8727 PR 0.7780 lift 3.24 Brier 0.1016 (273s)
+
+            model  roc_auc  roc_auc_ci_low  roc_auc_ci_high  pr_auc  pr_lift  brier  cv_roc_auc  cv_rank_roc  test_rank_roc
+         lightgbm   0.8736          0.8717           0.8755  0.7795   3.2443 0.1011      0.8528            1              1
+          xgboost   0.8735          0.8716           0.8754  0.7793   3.2435 0.1013      0.8521            3              2
+         catboost   0.8728          0.8710           0.8747  0.7781   3.2385 0.1016      0.8522            2              3
+    random_forest   0.8669          0.8650           0.8688  0.7679   3.1960 0.1036      0.8432            5              4
+gradient_boosting   0.8664          0.8645           0.8683  0.7680   3.1962 0.1039      0.8441            4              5
+         adaboost   0.8584          0.8564           0.8604  0.7536   3.1363 0.1635      0.8359            6              6
+    decision_tree   0.8576          0.8555           0.8596  0.7536   3.1366 0.1057      0.8334            7              7
+           logreg   0.8380          0.8357           0.8401  0.7242   3.0139 0.1125      0.8131            8              8
+       pca_logreg   0.8362          0.8338           0.8383  0.7215   3.0029 0.1128      0.8111            9              9
+         majority   0.5000          0.5000           0.5000  0.2403   1.0000 0.1847      0.5000           10             10

@@ -1,0 +1,38 @@
+column,type,justification,role
+dep_hour,known-in-advance,Hour of scheduled local departure,input
+dow,known-in-advance,Day of week of scheduled departure,input
+MONTH,known-in-advance,Calendar month from the schedule,input
+AIRLINE,static,Carrier identity,input
+ORIGIN_AIRPORT,static,Route origin,input
+DESTINATION_AIRPORT,static,Route destination,input
+DISTANCE,static,Route property,input
+SCHEDULED_TIME,known-in-advance,Published scheduled block time,input
+origin_sched_deps_hr,known-in-advance,"Scheduled departures at origin in that UTC hour (published schedule, incl. later-cancelled)",input
+turn_slack_min,known-in-advance,Scheduled arrival of previous leg to this scheduled departure,input
+prev_landed_by_T,observed-by-T,1 if the aircraft's previous leg had landed at or before T,input
+prev_arr_delay_T,observed-by-T,"Previous leg arrival delay, only if landed at or before T, else missing",input
+origin_dep_cnt_120,observed-by-T,Departures from origin in the 120 min up to T,input
+origin_late_rate_120,observed-by-T,Share of those departures that were >=15 min late,input
+origin_mean_delay_120,observed-by-T,Mean departure delay of those departures,input
+wx_tmpf,observed-by-T,Latest IEM ASOS/METAR 'tmpf' at or before T (<=3h old),input
+wx_dwpf,observed-by-T,Latest IEM ASOS/METAR 'dwpf' at or before T (<=3h old),input
+wx_relh,observed-by-T,Latest IEM ASOS/METAR 'relh' at or before T (<=3h old),input
+wx_drct,observed-by-T,Latest IEM ASOS/METAR 'drct' at or before T (<=3h old),input
+wx_sknt,observed-by-T,Latest IEM ASOS/METAR 'sknt' at or before T (<=3h old),input
+wx_gust,observed-by-T,Latest IEM ASOS/METAR 'gust' at or before T (<=3h old),input
+wx_vsby,observed-by-T,Latest IEM ASOS/METAR 'vsby' at or before T (<=3h old),input
+wx_p01i,observed-by-T,Latest IEM ASOS/METAR 'p01i' at or before T (<=3h old),input
+wx_skyc1,observed-by-T,Latest IEM ASOS/METAR 'skyc1' at or before T (<=3h old),input
+wx_age_min,observed-by-T,Age of the weather observation at T,input
+LATE,label,"DEPARTURE_DELAY >= 15; target, never an input",not an input
+split,bookkeeping,dev / gap / test tag from sched_dep_utc,not an input
+sched_dep_utc,bookkeeping,Scheduled departure in UTC; used for splits,not an input
+T,bookkeeping,Checkpoint time = scheduled departure minus lead,not an input
+TAIL_NUMBER,bookkeeping,"Key only, never an input",not an input
+DEPARTURE_DELAY,outcome-like,"Post-hoc analysis only, never an input",not an input
+DIVERTED,outcome-like,"Post-hoc analysis only, never an input",not an input
+AIR_SYSTEM_DELAY,outcome-like,"Delay cause, known only afterwards; post-hoc analysis only, never an input",not an input
+SECURITY_DELAY,outcome-like,"Delay cause, known only afterwards; post-hoc analysis only, never an input",not an input
+AIRLINE_DELAY,outcome-like,"Delay cause, known only afterwards; post-hoc analysis only, never an input",not an input
+LATE_AIRCRAFT_DELAY,outcome-like,"Delay cause, known only afterwards; post-hoc analysis only, never an input",not an input
+WEATHER_DELAY,outcome-like,"Delay cause, known only afterwards; post-hoc analysis only, never an input",not an input

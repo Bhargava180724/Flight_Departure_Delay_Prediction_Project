@@ -1,0 +1,2 @@
+checkpoint,model,roc_auc_mean,roc_auc_std,pr_auc_mean,pr_auc_std,pr_lift_mean,pr_lift_std,brier_mean,brier_std,roc_auc,pr_auc,pr_lift,brier,runs
+T30,xgboost,0.8636054952516572,,0.7628297932110699,,3.3040528176328525,,0.1002331140655229,,0.8636 ± 0.0000,0.7628 ± 0.0000,3.3041 ± 0.0000,0.1002 ± 0.0000,1

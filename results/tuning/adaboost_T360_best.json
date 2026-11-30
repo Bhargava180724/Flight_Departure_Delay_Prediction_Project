@@ -1,0 +1,13 @@
+{
+  "model": "adaboost",
+  "checkpoint": "T360",
+  "n_trials": 40,
+  "trial": 27,
+  "roc_auc": 0.7262879489989129,
+  "pr_auc": 0.5081016701660209,
+  "params": {
+    "n_estimators": 280,
+    "learning_rate": 0.6250829360211496,
+    "clf__estimator__max_depth": 4
+  }
+}

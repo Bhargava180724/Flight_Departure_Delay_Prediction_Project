@@ -1,0 +1,6 @@
+T360 adaboost fold 7: 426s
+T360 adaboost fold 8: 426s
+T360 adaboost fold 9: 426s
+T360 adaboost fold 10: 430s
+T360 adaboost fold 11: 432s
+saved /home/user35/ml_project/Flight_Departure_Delay_Prediction/results/analysis/oof_models/T360_adaboost.parquet

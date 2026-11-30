@@ -1,0 +1,14 @@
+{
+  "model": "random_forest",
+  "checkpoint": "T30",
+  "n_trials": 40,
+  "trial": 10,
+  "roc_auc": 0.8585159556106924,
+  "pr_auc": 0.7667339006301748,
+  "params": {
+    "n_estimators": 372,
+    "max_depth": 24,
+    "min_samples_leaf": 25,
+    "max_features": 0.5
+  }
+}

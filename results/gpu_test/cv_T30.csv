@@ -1,0 +1,2 @@
+checkpoint,model,fold,seed,train_end,valid_start,n_train,n_valid,roc_auc,pr_auc,base_rate,pr_lift,brier,fit_seconds,params
+T30,xgboost,7,0,2015-06-30 00:00:00+00:00,2015-07-01 00:00:00+00:00,1754119,322635,0.8636054952516572,0.7628297932110699,0.2308769972259674,3.3040528176328525,0.10023311406552295,8.0,"{""n_estimators"": 600, ""learning_rate"": 0.05, ""max_depth"": 7, ""subsample"": 0.8, ""colsample_bytree"": 0.8, ""tree_method"": ""hist"", ""enable_categorical"": true, ""max_cat_to_onehot"": 1, ""eval_metric"": ""logloss"", ""n_jobs"": -1, ""device"": ""cuda""}"

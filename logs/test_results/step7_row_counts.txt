@@ -1,0 +1,7 @@
+model     variant          
+lightgbm  default               5
+logreg    default              15
+          default_sub200000     1
+majority  default               5
+xgboost   default              15
+dtype: int64

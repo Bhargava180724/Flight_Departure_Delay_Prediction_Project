@@ -1,0 +1,9 @@
+saved results/analysis/threshold_T30.png
+saved results/analysis/threshold_T360.png
+checkpoint    model         operating_point  threshold  precision  recall     f1  flagged_share
+       T30 lightgbm max F1 (threshold 0.35)     0.3500     0.7380  0.5843 0.6522         0.1383
+       T30 lightgbm       top 5% of flights     0.8309     0.9293  0.2800 0.4266         0.0500
+       T30 lightgbm      top 10% of flights     0.5371     0.8094  0.4800 0.5957         0.1000
+      T360 lightgbm max F1 (threshold 0.25)     0.2500     0.3824  0.4942 0.4311         0.2257
+      T360 lightgbm       top 5% of flights     0.4404     0.6089  0.1793 0.2746         0.0500
+      T360 lightgbm      top 10% of flights     0.3517     0.4854  0.2836 0.3538         0.1000

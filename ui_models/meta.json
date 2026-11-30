@@ -1,0 +1,124 @@
+{
+  "models": {
+    "T30_lightgbm": {
+      "checkpoint": "T30",
+      "model": "lightgbm",
+      "fit_seconds": 162.6,
+      "train_rows": 3344229,
+      "seed": 0,
+      "size_mb": 33.2,
+      "trained_utc": "2026-11-30T10:29:48.034807+00:00",
+      "git_commit": "1c2c8e88db8940bd37dc4b449dee8c9bf734e427"
+    },
+    "T30_xgboost": {
+      "checkpoint": "T30",
+      "model": "xgboost",
+      "fit_seconds": 29.2,
+      "train_rows": 3344229,
+      "seed": 0,
+      "size_mb": 120.8,
+      "trained_utc": "2026-11-30T10:30:17.423386+00:00",
+      "git_commit": "1c2c8e88db8940bd37dc4b449dee8c9bf734e427"
+    },
+    "T30_catboost": {
+      "checkpoint": "T30",
+      "model": "catboost",
+      "fit_seconds": 274.1,
+      "train_rows": 3344229,
+      "seed": 0,
+      "size_mb": 131.7,
+      "trained_utc": "2026-11-30T10:34:51.586754+00:00",
+      "git_commit": "1c2c8e88db8940bd37dc4b449dee8c9bf734e427"
+    },
+    "T30_logreg": {
+      "checkpoint": "T30",
+      "model": "logreg",
+      "fit_seconds": 19.7,
+      "train_rows": 3344229,
+      "seed": 0,
+      "size_mb": 0.0,
+      "trained_utc": "2026-11-30T10:35:11.308768+00:00",
+      "git_commit": "1c2c8e88db8940bd37dc4b449dee8c9bf734e427"
+    },
+    "T30_decision_tree": {
+      "checkpoint": "T30",
+      "model": "decision_tree",
+      "fit_seconds": 41.4,
+      "train_rows": 3344229,
+      "seed": 0,
+      "size_mb": 0.1,
+      "trained_utc": "2026-11-30T10:35:52.678759+00:00",
+      "git_commit": "1c2c8e88db8940bd37dc4b449dee8c9bf734e427"
+    },
+    "T360_lightgbm": {
+      "checkpoint": "T360",
+      "model": "lightgbm",
+      "fit_seconds": 195.4,
+      "train_rows": 3344247,
+      "seed": 0,
+      "size_mb": 44.6,
+      "trained_utc": "2026-11-30T10:39:13.802214+00:00",
+      "git_commit": "1c2c8e88db8940bd37dc4b449dee8c9bf734e427"
+    },
+    "T360_xgboost": {
+      "checkpoint": "T360",
+      "model": "xgboost",
+      "fit_seconds": 23.1,
+      "train_rows": 3344247,
+      "seed": 0,
+      "size_mb": 77.3,
+      "trained_utc": "2026-11-30T10:39:37.021228+00:00",
+      "git_commit": "1c2c8e88db8940bd37dc4b449dee8c9bf734e427"
+    },
+    "T360_catboost": {
+      "checkpoint": "T360",
+      "model": "catboost",
+      "fit_seconds": 114.7,
+      "train_rows": 3344247,
+      "seed": 0,
+      "size_mb": 122.0,
+      "trained_utc": "2026-11-30T10:41:31.753806+00:00",
+      "git_commit": "1c2c8e88db8940bd37dc4b449dee8c9bf734e427"
+    },
+    "T360_logreg": {
+      "checkpoint": "T360",
+      "model": "logreg",
+      "fit_seconds": 27.9,
+      "train_rows": 3344247,
+      "seed": 0,
+      "size_mb": 0.0,
+      "trained_utc": "2026-11-30T10:41:59.625727+00:00",
+      "git_commit": "1c2c8e88db8940bd37dc4b449dee8c9bf734e427"
+    },
+    "T360_decision_tree": {
+      "checkpoint": "T360",
+      "model": "decision_tree",
+      "fit_seconds": 37.9,
+      "train_rows": 3344247,
+      "seed": 0,
+      "size_mb": 0.2,
+      "trained_utc": "2026-11-30T10:42:37.544360+00:00",
+      "git_commit": "1c2c8e88db8940bd37dc4b449dee8c9bf734e427"
+    }
+  },
+  "checkpoints": {
+    "T30": {
+      "train_rows": 3344229,
+      "train_from": "2015-01-01 07:15:00+00:00",
+      "train_to": "2015-12-06 23:59:00+00:00",
+      "dev_late_rate": 0.19429141963663374,
+      "best_f1_threshold": 0.35,
+      "test_rows": 230302,
+      "test_late_rate": 0.24027146963552207
+    },
+    "T360": {
+      "train_rows": 3344247,
+      "train_from": "2015-01-01 07:15:00+00:00",
+      "train_to": "2015-12-06 23:59:00+00:00",
+      "dev_late_rate": 0.19429037388685705,
+      "best_f1_threshold": 0.25,
+      "test_rows": 230304,
+      "test_late_rate": 0.2402693830762818
+    }
+  }
+}

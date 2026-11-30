@@ -1,0 +1,65 @@
+tuning ['gradient_boosting'] on ['T360']: 40 trials per model, TPE seed 0
+
+=== T360: fold tune_6, train until 2015-05-31 (1,445,375 rows), validate 2015-06-01..2015-07-01 (309,989 rows)
+T360 gradient_boosting  untuned June: ROC 0.7289  PR 0.5107  (307s)
+T360 gradient_boosting  trial   1/40: ROC 0.7241 (best 0.7241, untuned 0.7289)  443s
+T360 gradient_boosting  trial   2/40: ROC 0.7287 (best 0.7287, untuned 0.7289)  321s
+T360 gradient_boosting  trial   3/40: ROC 0.7304 (best 0.7304, untuned 0.7289)  525s
+T360 gradient_boosting  trial   4/40: ROC 0.7202 (best 0.7304, untuned 0.7289)  303s
+T360 gradient_boosting  trial   5/40: ROC 0.7281 (best 0.7304, untuned 0.7289)  466s
+T360 gradient_boosting  trial   6/40: ROC 0.7242 (best 0.7304, untuned 0.7289)  1355s
+T360 gradient_boosting  trial   7/40: ROC 0.7165 (best 0.7304, untuned 0.7289)  261s
+T360 gradient_boosting  trial   8/40: ROC 0.7261 (best 0.7304, untuned 0.7289)  661s
+T360 gradient_boosting  trial   9/40: ROC 0.7211 (best 0.7304, untuned 0.7289)  399s
+T360 gradient_boosting  trial  10/40: ROC 0.7263 (best 0.7304, untuned 0.7289)  1397s
+T360 gradient_boosting  trial  11/40: ROC 0.7236 (best 0.7304, untuned 0.7289)  942s
+T360 gradient_boosting  trial  12/40: ROC 0.7308 (best 0.7308, untuned 0.7289)  1021s
+T360 gradient_boosting  trial  13/40: ROC 0.7312 (best 0.7312, untuned 0.7289)  380s
+T360 gradient_boosting  trial  14/40: ROC 0.7315 (best 0.7315, untuned 0.7289)  362s
+T360 gradient_boosting  trial  15/40: ROC 0.7315 (best 0.7315, untuned 0.7289)  241s
+T360 gradient_boosting  trial  16/40: ROC 0.7309 (best 0.7315, untuned 0.7289)  292s
+T360 gradient_boosting  trial  17/40: ROC 0.7230 (best 0.7315, untuned 0.7289)  203s
+T360 gradient_boosting  trial  18/40: ROC 0.7227 (best 0.7315, untuned 0.7289)  218s
+T360 gradient_boosting  trial  19/40: ROC 0.7310 (best 0.7315, untuned 0.7289)  380s
+T360 gradient_boosting  trial  20/40: ROC 0.7332 (best 0.7332, untuned 0.7289)  550s
+T360 gradient_boosting  trial  21/40: ROC 0.7331 (best 0.7332, untuned 0.7289)  594s
+T360 gradient_boosting  trial  22/40: ROC 0.7335 (best 0.7335, untuned 0.7289)  668s
+T360 gradient_boosting  trial  23/40: ROC 0.7335 (best 0.7335, untuned 0.7289)  852s
+T360 gradient_boosting  trial  24/40: ROC 0.7334 (best 0.7335, untuned 0.7289)  738s
+T360 gradient_boosting  trial  25/40: ROC 0.7305 (best 0.7335, untuned 0.7289)  744s
+T360 gradient_boosting  trial  26/40: ROC 0.7323 (best 0.7335, untuned 0.7289)  677s
+T360 gradient_boosting  trial  27/40: ROC 0.7321 (best 0.7335, untuned 0.7289)  783s
+T360 gradient_boosting  trial  28/40: ROC 0.7325 (best 0.7335, untuned 0.7289)  486s
+T360 gradient_boosting  trial  29/40: ROC 0.7326 (best 0.7335, untuned 0.7289)  461s
+tuning ['gradient_boosting'] on ['T360']: 40 trials per model, TPE seed 0
+
+=== T360: fold tune_6, train until 2015-05-31 (1,445,375 rows), validate 2015-06-01..2015-07-01 (309,989 rows)
+T360 gradient_boosting  trial  33/40: ROC 0.7326 (best 0.7335, untuned 0.7289)  1176s
+T360 gradient_boosting  trial  31/40: ROC 0.7330 (best 0.7335, untuned 0.7289)  1297s
+T360 gradient_boosting  trial  32/40: ROC 0.7331 (best 0.7335, untuned 0.7289)  1407s
+T360 gradient_boosting  trial  35/40: ROC 0.7338 (best 0.7338, untuned 0.7289)  992s
+T360 gradient_boosting  trial  34/40: ROC 0.7317 (best 0.7338, untuned 0.7289)  1162s
+T360 gradient_boosting  trial  36/40: ROC 0.7330 (best 0.7338, untuned 0.7289)  1136s
+T360 gradient_boosting  trial  38/40: ROC 0.7296 (best 0.7338, untuned 0.7289)  888s
+T360 gradient_boosting  trial  39/40: ROC 0.7320 (best 0.7338, untuned 0.7289)  862s
+T360 gradient_boosting  trial  37/40: ROC 0.7330 (best 0.7338, untuned 0.7289)  1214s
+T360 gradient_boosting  trial  40/40: ROC 0.7324 (best 0.7338, untuned 0.7289)  784s
+T360 gradient_boosting  trial  41/40: ROC 0.7314 (best 0.7338, untuned 0.7289)  651s
+T360 gradient_boosting  BEST ROC 0.7338 vs untuned 0.7289 (gain +0.0049): {'n_estimators': 296, 'learning_rate': 0.027691090851841352, 'max_depth': 6, 'subsample': 0.6685758036870231}
+
+checkpoint             model  n_trials  untuned_roc_june  tuned_roc_june  gain_roc  untuned_pr_june  tuned_pr_june
+       T30          adaboost        40            0.8492          0.8538    0.0046           0.7469         0.7582
+       T30          catboost        40            0.8660          0.8671    0.0012           0.7767         0.7784
+       T30     decision_tree        40            0.8435          0.8477    0.0043           0.7446         0.7520
+       T30          lightgbm        40            0.8654          0.8673    0.0019           0.7770         0.7791
+       T30            logreg        40            0.8337          0.8338    0.0001           0.7253         0.7250
+       T30        pca_logreg        40            0.8268          0.8321    0.0052           0.7107         0.7224
+       T30     random_forest        40            0.8560          0.8585    0.0025           0.7607         0.7667
+       T30           xgboost        40            0.8645          0.8669    0.0024           0.7752         0.7782
+      T360          adaboost        40            0.7206          0.7263    0.0057           0.5024         0.5081
+      T360          catboost        40            0.7380          0.7424    0.0043           0.5162         0.5305
+      T360     decision_tree        40            0.7087          0.7139    0.0052           0.4865         0.4927
+      T360 gradient_boosting        40            0.7289          0.7338    0.0049           0.5107         0.5196
+      T360            logreg        40            0.6587          0.6617    0.0030           0.3909         0.3945
+      T360        pca_logreg        40            0.6460          0.6616    0.0156           0.3744         0.3977
+      T360           xgboost        40            0.7421          0.7466    0.0045           0.5310         0.5383

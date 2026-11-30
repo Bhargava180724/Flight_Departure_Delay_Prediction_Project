@@ -1,0 +1,6 @@
+T30 decision_tree fold 7: 27s
+T30 decision_tree fold 8: 43s
+T30 decision_tree fold 9: 45s
+T30 decision_tree fold 10: 57s
+T30 decision_tree fold 11: 65s
+saved /home/user35/ml_project/Flight_Departure_Delay_Prediction/results/analysis/oof_models/T30_decision_tree.parquet

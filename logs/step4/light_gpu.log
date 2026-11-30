@@ -1,0 +1,324 @@
+variant: tuned
+
+=== T30: 3,344,229 development flights, LATE rate 0.1943
+T30 majority           [tuned] fold  7 seed 0: ROC 0.5000  PR 0.2309  lift 1.00  (1,754,119 train rows, 0s)
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T30 logreg             [tuned] fold  7 seed 0: ROC 0.8306  PR 0.7103  lift 3.08  (1,754,119 train rows, 23s)
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T30 logreg             [tuned] fold  7 seed 1: ROC 0.8306  PR 0.7103  lift 3.08  (1,754,119 train rows, 22s)
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T30 logreg             [tuned] fold  7 seed 2: ROC 0.8307  PR 0.7104  lift 3.08  (1,754,119 train rows, 20s)
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T30 pca_logreg         [tuned] fold  7 seed 0: ROC 0.8287  PR 0.7077  lift 3.07  (1,754,119 train rows, 15s)
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T30 pca_logreg         [tuned] fold  7 seed 1: ROC 0.8287  PR 0.7077  lift 3.07  (1,754,119 train rows, 14s)
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T30 pca_logreg         [tuned] fold  7 seed 2: ROC 0.8287  PR 0.7077  lift 3.07  (1,754,119 train rows, 19s)
+T30 decision_tree      [tuned] fold  7 seed 0: ROC 0.8477  PR 0.7412  lift 3.21  (1,754,119 train rows, 31s)
+T30 decision_tree      [tuned] fold  7 seed 1: ROC 0.8481  PR 0.7414  lift 3.21  (1,754,119 train rows, 34s)
+T30 decision_tree      [tuned] fold  7 seed 2: ROC 0.8479  PR 0.7414  lift 3.21  (1,754,119 train rows, 32s)
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/xgboost/core.py:569: UserWarning: [11:39:53] WARNING: /__w/xgboost/xgboost/src/common/error_msg.cc:62: Falling back to prediction using DMatrix due to mismatched devices. This might lead to higher memory usage and slower performance. XGBoost is running on: cuda:0, while the input data is on: cpu.
+Potential solutions:
+- Use a data structure that matches the device ordinal in the booster.
+- Set the device for booster before call to inplace_predict.
+
+This warning will only be shown once.
+
+  return func(**kwargs)
+T30 xgboost            [tuned] fold  7 seed 0: ROC 0.8654  PR 0.7655  lift 3.32  (1,754,119 train rows, 26s)
+T30 xgboost            [tuned] fold  7 seed 1: ROC 0.8655  PR 0.7657  lift 3.32  (1,754,119 train rows, 25s)
+T30 xgboost            [tuned] fold  7 seed 2: ROC 0.8655  PR 0.7656  lift 3.32  (1,754,119 train rows, 23s)
+T30 catboost           [tuned] fold  7 seed 0: ROC 0.8659  PR 0.7651  lift 3.31  (1,754,119 train rows, 154s)
+T30 catboost           [tuned] fold  7 seed 1: ROC 0.8658  PR 0.7650  lift 3.31  (1,754,119 train rows, 157s)
+T30 catboost           [tuned] fold  7 seed 2: ROC 0.8659  PR 0.7649  lift 3.31  (1,754,119 train rows, 156s)
+T30 majority           [tuned] fold  8 seed 0: ROC 0.5000  PR 0.2085  lift 1.00  (2,076,332 train rows, 0s)
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T30 logreg             [tuned] fold  8 seed 0: ROC 0.8209  PR 0.6792  lift 3.26  (2,076,332 train rows, 24s)
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T30 logreg             [tuned] fold  8 seed 1: ROC 0.8209  PR 0.6792  lift 3.26  (2,076,332 train rows, 24s)
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T30 logreg             [tuned] fold  8 seed 2: ROC 0.8210  PR 0.6792  lift 3.26  (2,076,332 train rows, 26s)
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T30 pca_logreg         [tuned] fold  8 seed 0: ROC 0.8188  PR 0.6760  lift 3.24  (2,076,332 train rows, 29s)
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T30 pca_logreg         [tuned] fold  8 seed 1: ROC 0.8188  PR 0.6760  lift 3.24  (2,076,332 train rows, 29s)
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T30 pca_logreg         [tuned] fold  8 seed 2: ROC 0.8188  PR 0.6760  lift 3.24  (2,076,332 train rows, 29s)
+T30 decision_tree      [tuned] fold  8 seed 0: ROC 0.8402  PR 0.7135  lift 3.42  (2,076,332 train rows, 51s)
+T30 decision_tree      [tuned] fold  8 seed 1: ROC 0.8400  PR 0.7133  lift 3.42  (2,076,332 train rows, 40s)
+T30 decision_tree      [tuned] fold  8 seed 2: ROC 0.8403  PR 0.7136  lift 3.42  (2,076,332 train rows, 35s)
+T30 xgboost            [tuned] fold  8 seed 0: ROC 0.8589  PR 0.7421  lift 3.56  (2,076,332 train rows, 25s)
+T30 xgboost            [tuned] fold  8 seed 1: ROC 0.8589  PR 0.7422  lift 3.56  (2,076,332 train rows, 26s)
+T30 xgboost            [tuned] fold  8 seed 2: ROC 0.8588  PR 0.7420  lift 3.56  (2,076,332 train rows, 26s)
+T30 catboost           [tuned] fold  8 seed 0: ROC 0.8588  PR 0.7411  lift 3.55  (2,076,332 train rows, 175s)
+T30 catboost           [tuned] fold  8 seed 1: ROC 0.8590  PR 0.7414  lift 3.56  (2,076,332 train rows, 178s)
+T30 catboost           [tuned] fold  8 seed 2: ROC 0.8588  PR 0.7410  lift 3.55  (2,076,332 train rows, 178s)
+T30 majority           [tuned] fold  9 seed 0: ROC 0.5000  PR 0.1358  lift 1.00  (2,394,269 train rows, 0s)
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T30 logreg             [tuned] fold  9 seed 0: ROC 0.8036  PR 0.5827  lift 4.29  (2,394,269 train rows, 31s)
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T30 logreg             [tuned] fold  9 seed 1: ROC 0.8036  PR 0.5827  lift 4.29  (2,394,269 train rows, 36s)
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T30 logreg             [tuned] fold  9 seed 2: ROC 0.8036  PR 0.5827  lift 4.29  (2,394,269 train rows, 22s)
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T30 pca_logreg         [tuned] fold  9 seed 0: ROC 0.8014  PR 0.5789  lift 4.26  (2,394,269 train rows, 36s)
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T30 pca_logreg         [tuned] fold  9 seed 1: ROC 0.8014  PR 0.5789  lift 4.26  (2,394,269 train rows, 25s)
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T30 pca_logreg         [tuned] fold  9 seed 2: ROC 0.8014  PR 0.5789  lift 4.26  (2,394,269 train rows, 36s)
+T30 decision_tree      [tuned] fold  9 seed 0: ROC 0.8215  PR 0.6198  lift 4.56  (2,394,269 train rows, 65s)
+T30 decision_tree      [tuned] fold  9 seed 1: ROC 0.8218  PR 0.6198  lift 4.56  (2,394,269 train rows, 69s)
+T30 decision_tree      [tuned] fold  9 seed 2: ROC 0.8217  PR 0.6202  lift 4.57  (2,394,269 train rows, 51s)
+T30 xgboost            [tuned] fold  9 seed 0: ROC 0.8421  PR 0.6506  lift 4.79  (2,394,269 train rows, 28s)
+T30 xgboost            [tuned] fold  9 seed 1: ROC 0.8421  PR 0.6505  lift 4.79  (2,394,269 train rows, 26s)
+T30 xgboost            [tuned] fold  9 seed 2: ROC 0.8420  PR 0.6505  lift 4.79  (2,394,269 train rows, 28s)
+T30 catboost           [tuned] fold  9 seed 0: ROC 0.8423  PR 0.6501  lift 4.79  (2,394,269 train rows, 203s)
+T30 catboost           [tuned] fold  9 seed 1: ROC 0.8420  PR 0.6498  lift 4.78  (2,394,269 train rows, 207s)
+T30 catboost           [tuned] fold  9 seed 2: ROC 0.8422  PR 0.6497  lift 4.78  (2,394,269 train rows, 208s)
+T30 majority           [tuned] fold 10 seed 0: ROC 0.5000  PR 0.1324  lift 1.00  (2,685,514 train rows, 0s)
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T30 logreg             [tuned] fold 10 seed 0: ROC 0.7951  PR 0.5655  lift 4.27  (2,685,514 train rows, 33s)
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T30 logreg             [tuned] fold 10 seed 1: ROC 0.7951  PR 0.5655  lift 4.27  (2,685,514 train rows, 42s)
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T30 logreg             [tuned] fold 10 seed 2: ROC 0.7949  PR 0.5655  lift 4.27  (2,685,514 train rows, 44s)
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T30 pca_logreg         [tuned] fold 10 seed 0: ROC 0.7929  PR 0.5629  lift 4.25  (2,685,514 train rows, 39s)
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T30 pca_logreg         [tuned] fold 10 seed 1: ROC 0.7929  PR 0.5628  lift 4.25  (2,685,514 train rows, 32s)
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T30 pca_logreg         [tuned] fold 10 seed 2: ROC 0.7929  PR 0.5628  lift 4.25  (2,685,514 train rows, 40s)
+T30 decision_tree      [tuned] fold 10 seed 0: ROC 0.8192  PR 0.6152  lift 4.65  (2,685,514 train rows, 69s)
+T30 decision_tree      [tuned] fold 10 seed 1: ROC 0.8188  PR 0.6148  lift 4.64  (2,685,514 train rows, 56s)
+T30 decision_tree      [tuned] fold 10 seed 2: ROC 0.8190  PR 0.6152  lift 4.65  (2,685,514 train rows, 50s)
+T30 xgboost            [tuned] fold 10 seed 0: ROC 0.8384  PR 0.6444  lift 4.87  (2,685,514 train rows, 31s)
+T30 xgboost            [tuned] fold 10 seed 1: ROC 0.8381  PR 0.6442  lift 4.87  (2,685,514 train rows, 30s)
+T30 xgboost            [tuned] fold 10 seed 2: ROC 0.8383  PR 0.6445  lift 4.87  (2,685,514 train rows, 31s)
+T30 catboost           [tuned] fold 10 seed 0: ROC 0.8382  PR 0.6436  lift 4.86  (2,685,514 train rows, 228s)
+T30 catboost           [tuned] fold 10 seed 1: ROC 0.8382  PR 0.6434  lift 4.86  (2,685,514 train rows, 231s)
+T30 catboost           [tuned] fold 10 seed 2: ROC 0.8383  PR 0.6437  lift 4.86  (2,685,514 train rows, 231s)
+T30 majority           [tuned] fold 11 seed 0: ROC 0.5000  PR 0.1579  lift 1.00  (2,991,341 train rows, 0s)
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T30 logreg             [tuned] fold 11 seed 0: ROC 0.8153  PR 0.6173  lift 3.91  (2,991,341 train rows, 46s)
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T30 logreg             [tuned] fold 11 seed 1: ROC 0.8153  PR 0.6173  lift 3.91  (2,991,341 train rows, 42s)
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T30 logreg             [tuned] fold 11 seed 2: ROC 0.8152  PR 0.6173  lift 3.91  (2,991,341 train rows, 39s)
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T30 pca_logreg         [tuned] fold 11 seed 0: ROC 0.8137  PR 0.6149  lift 3.89  (2,991,341 train rows, 31s)
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T30 pca_logreg         [tuned] fold 11 seed 1: ROC 0.8137  PR 0.6149  lift 3.89  (2,991,341 train rows, 23s)
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T30 pca_logreg         [tuned] fold 11 seed 2: ROC 0.8137  PR 0.6149  lift 3.89  (2,991,341 train rows, 36s)
+T30 decision_tree      [tuned] fold 11 seed 0: ROC 0.8384  PR 0.6612  lift 4.19  (2,991,341 train rows, 68s)
+T30 decision_tree      [tuned] fold 11 seed 1: ROC 0.8382  PR 0.6609  lift 4.19  (2,991,341 train rows, 64s)
+T30 decision_tree      [tuned] fold 11 seed 2: ROC 0.8385  PR 0.6613  lift 4.19  (2,991,341 train rows, 55s)
+T30 xgboost            [tuned] fold 11 seed 0: ROC 0.8559  PR 0.6899  lift 4.37  (2,991,341 train rows, 31s)
+T30 xgboost            [tuned] fold 11 seed 1: ROC 0.8559  PR 0.6901  lift 4.37  (2,991,341 train rows, 35s)
+T30 xgboost            [tuned] fold 11 seed 2: ROC 0.8560  PR 0.6901  lift 4.37  (2,991,341 train rows, 35s)
+T30 catboost           [tuned] fold 11 seed 0: ROC 0.8561  PR 0.6893  lift 4.37  (2,991,341 train rows, 261s)
+T30 catboost           [tuned] fold 11 seed 1: ROC 0.8559  PR 0.6895  lift 4.37  (2,991,341 train rows, 265s)
+T30 catboost           [tuned] fold 11 seed 2: ROC 0.8560  PR 0.6897  lift 4.37  (2,991,341 train rows, 283s)
+
+checkpoint         model variant         roc_auc          pr_auc         pr_lift  runs
+       T30      catboost   tuned 0.8522 +/- 0.0108 0.6978 +/- 0.0501 4.1758 +/- 0.6554    15
+       T30       xgboost   tuned 0.8521 +/- 0.0107 0.6985 +/- 0.0501 4.1801 +/- 0.6563    15
+       T30 decision_tree   tuned 0.8334 +/- 0.0116 0.6702 +/- 0.0519 4.0057 +/- 0.6081    15
+       T30        logreg   tuned 0.8131 +/- 0.0130 0.6310 +/- 0.0575 3.7607 +/- 0.5244    15
+       T30    pca_logreg   tuned 0.8111 +/- 0.0131 0.6281 +/- 0.0576 3.7428 +/- 0.5197    15
+       T30      majority   tuned 0.5000 +/- 0.0000 0.1731 +/- 0.0444 1.0000 +/- 0.0000     5
+variant: tuned
+
+=== T360: 3,344,247 development flights, LATE rate 0.1943
+T360 majority           [tuned] fold  7 seed 0: ROC 0.5000  PR 0.2309  lift 1.00  (1,754,133 train rows, 0s)
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T360 logreg             [tuned] fold  7 seed 0: ROC 0.6725  PR 0.3715  lift 1.61  (1,754,133 train rows, 33s)
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T360 logreg             [tuned] fold  7 seed 1: ROC 0.6726  PR 0.3715  lift 1.61  (1,754,133 train rows, 30s)
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T360 logreg             [tuned] fold  7 seed 2: ROC 0.6725  PR 0.3714  lift 1.61  (1,754,133 train rows, 29s)
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T360 pca_logreg         [tuned] fold  7 seed 0: ROC 0.6646  PR 0.3661  lift 1.59  (1,754,133 train rows, 18s)
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T360 pca_logreg         [tuned] fold  7 seed 1: ROC 0.6646  PR 0.3661  lift 1.59  (1,754,133 train rows, 20s)
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T360 pca_logreg         [tuned] fold  7 seed 2: ROC 0.6646  PR 0.3661  lift 1.59  (1,754,133 train rows, 18s)
+T360 decision_tree      [tuned] fold  7 seed 0: ROC 0.7099  PR 0.4625  lift 2.00  (1,754,133 train rows, 34s)
+T360 decision_tree      [tuned] fold  7 seed 1: ROC 0.7099  PR 0.4626  lift 2.00  (1,754,133 train rows, 31s)
+T360 decision_tree      [tuned] fold  7 seed 2: ROC 0.7101  PR 0.4626  lift 2.00  (1,754,133 train rows, 30s)
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/xgboost/core.py:569: UserWarning: [13:08:36] WARNING: /__w/xgboost/xgboost/src/common/error_msg.cc:62: Falling back to prediction using DMatrix due to mismatched devices. This might lead to higher memory usage and slower performance. XGBoost is running on: cuda:0, while the input data is on: cpu.
+Potential solutions:
+- Use a data structure that matches the device ordinal in the booster.
+- Set the device for booster before call to inplace_predict.
+
+This warning will only be shown once.
+
+  return func(**kwargs)
+T360 xgboost            [tuned] fold  7 seed 0: ROC 0.7428  PR 0.5091  lift 2.20  (1,754,133 train rows, 21s)
+T360 xgboost            [tuned] fold  7 seed 1: ROC 0.7427  PR 0.5087  lift 2.20  (1,754,133 train rows, 22s)
+T360 xgboost            [tuned] fold  7 seed 2: ROC 0.7427  PR 0.5089  lift 2.20  (1,754,133 train rows, 21s)
+T360 catboost           [tuned] fold  7 seed 0: ROC 0.7395  PR 0.5042  lift 2.18  (1,754,133 train rows, 77s)
+T360 catboost           [tuned] fold  7 seed 1: ROC 0.7396  PR 0.5044  lift 2.18  (1,754,133 train rows, 71s)
+T360 catboost           [tuned] fold  7 seed 2: ROC 0.7396  PR 0.5039  lift 2.18  (1,754,133 train rows, 72s)
+T360 majority           [tuned] fold  8 seed 0: ROC 0.5000  PR 0.2085  lift 1.00  (2,076,348 train rows, 0s)
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T360 logreg             [tuned] fold  8 seed 0: ROC 0.6538  PR 0.3224  lift 1.55  (2,076,348 train rows, 36s)
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T360 logreg             [tuned] fold  8 seed 1: ROC 0.6538  PR 0.3223  lift 1.55  (2,076,348 train rows, 42s)
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T360 logreg             [tuned] fold  8 seed 2: ROC 0.6538  PR 0.3224  lift 1.55  (2,076,348 train rows, 41s)
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T360 pca_logreg         [tuned] fold  8 seed 0: ROC 0.6452  PR 0.3145  lift 1.51  (2,076,348 train rows, 29s)
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T360 pca_logreg         [tuned] fold  8 seed 1: ROC 0.6452  PR 0.3145  lift 1.51  (2,076,348 train rows, 32s)
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T360 pca_logreg         [tuned] fold  8 seed 2: ROC 0.6452  PR 0.3145  lift 1.51  (2,076,348 train rows, 33s)
+T360 decision_tree      [tuned] fold  8 seed 0: ROC 0.7060  PR 0.4387  lift 2.10  (2,076,348 train rows, 59s)
+T360 decision_tree      [tuned] fold  8 seed 1: ROC 0.7055  PR 0.4387  lift 2.10  (2,076,348 train rows, 55s)
+T360 decision_tree      [tuned] fold  8 seed 2: ROC 0.7065  PR 0.4393  lift 2.11  (2,076,348 train rows, 50s)
+T360 xgboost            [tuned] fold  8 seed 0: ROC 0.7353  PR 0.4801  lift 2.30  (2,076,348 train rows, 21s)
+T360 xgboost            [tuned] fold  8 seed 1: ROC 0.7351  PR 0.4802  lift 2.30  (2,076,348 train rows, 21s)
+T360 xgboost            [tuned] fold  8 seed 2: ROC 0.7352  PR 0.4799  lift 2.30  (2,076,348 train rows, 23s)
+T360 catboost           [tuned] fold  8 seed 0: ROC 0.7273  PR 0.4686  lift 2.25  (2,076,348 train rows, 82s)
+T360 catboost           [tuned] fold  8 seed 1: ROC 0.7272  PR 0.4685  lift 2.25  (2,076,348 train rows, 83s)
+T360 catboost           [tuned] fold  8 seed 2: ROC 0.7267  PR 0.4678  lift 2.24  (2,076,348 train rows, 78s)
+T360 majority           [tuned] fold  9 seed 0: ROC 0.5000  PR 0.1358  lift 1.00  (2,394,285 train rows, 0s)
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T360 logreg             [tuned] fold  9 seed 0: ROC 0.6352  PR 0.2078  lift 1.53  (2,394,285 train rows, 33s)
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T360 logreg             [tuned] fold  9 seed 1: ROC 0.6352  PR 0.2079  lift 1.53  (2,394,285 train rows, 42s)
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T360 logreg             [tuned] fold  9 seed 2: ROC 0.6352  PR 0.2079  lift 1.53  (2,394,285 train rows, 34s)
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T360 pca_logreg         [tuned] fold  9 seed 0: ROC 0.6308  PR 0.2048  lift 1.51  (2,394,285 train rows, 28s)
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T360 pca_logreg         [tuned] fold  9 seed 1: ROC 0.6308  PR 0.2048  lift 1.51  (2,394,285 train rows, 29s)
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T360 pca_logreg         [tuned] fold  9 seed 2: ROC 0.6308  PR 0.2048  lift 1.51  (2,394,285 train rows, 28s)
+T360 decision_tree      [tuned] fold  9 seed 0: ROC 0.6920  PR 0.3311  lift 2.44  (2,394,285 train rows, 46s)
+T360 decision_tree      [tuned] fold  9 seed 1: ROC 0.6918  PR 0.3312  lift 2.44  (2,394,285 train rows, 51s)
+T360 decision_tree      [tuned] fold  9 seed 2: ROC 0.6920  PR 0.3312  lift 2.44  (2,394,285 train rows, 72s)
+T360 xgboost            [tuned] fold  9 seed 0: ROC 0.7243  PR 0.3697  lift 2.72  (2,394,285 train rows, 25s)
+T360 xgboost            [tuned] fold  9 seed 1: ROC 0.7242  PR 0.3694  lift 2.72  (2,394,285 train rows, 24s)
+T360 xgboost            [tuned] fold  9 seed 2: ROC 0.7242  PR 0.3695  lift 2.72  (2,394,285 train rows, 26s)
+T360 catboost           [tuned] fold  9 seed 0: ROC 0.7182  PR 0.3593  lift 2.65  (2,394,285 train rows, 92s)
+T360 catboost           [tuned] fold  9 seed 1: ROC 0.7185  PR 0.3598  lift 2.65  (2,394,285 train rows, 89s)
+T360 catboost           [tuned] fold  9 seed 2: ROC 0.7186  PR 0.3587  lift 2.64  (2,394,285 train rows, 92s)
+T360 majority           [tuned] fold 10 seed 0: ROC 0.5000  PR 0.1324  lift 1.00  (2,685,530 train rows, 1s)
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T360 logreg             [tuned] fold 10 seed 0: ROC 0.6280  PR 0.2067  lift 1.56  (2,685,530 train rows, 53s)
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T360 logreg             [tuned] fold 10 seed 1: ROC 0.6279  PR 0.2067  lift 1.56  (2,685,530 train rows, 48s)
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T360 logreg             [tuned] fold 10 seed 2: ROC 0.6279  PR 0.2067  lift 1.56  (2,685,530 train rows, 53s)
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T360 pca_logreg         [tuned] fold 10 seed 0: ROC 0.6228  PR 0.2002  lift 1.51  (2,685,530 train rows, 28s)
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T360 pca_logreg         [tuned] fold 10 seed 1: ROC 0.6228  PR 0.2002  lift 1.51  (2,685,530 train rows, 34s)
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T360 pca_logreg         [tuned] fold 10 seed 2: ROC 0.6228  PR 0.2002  lift 1.51  (2,685,530 train rows, 40s)
+T360 decision_tree      [tuned] fold 10 seed 0: ROC 0.6727  PR 0.3161  lift 2.39  (2,685,530 train rows, 62s)
+T360 decision_tree      [tuned] fold 10 seed 1: ROC 0.6718  PR 0.3156  lift 2.38  (2,685,530 train rows, 57s)
+T360 decision_tree      [tuned] fold 10 seed 2: ROC 0.6719  PR 0.3145  lift 2.38  (2,685,530 train rows, 56s)
+T360 xgboost            [tuned] fold 10 seed 0: ROC 0.7183  PR 0.3676  lift 2.78  (2,685,530 train rows, 27s)
+T360 xgboost            [tuned] fold 10 seed 1: ROC 0.7182  PR 0.3678  lift 2.78  (2,685,530 train rows, 25s)
+T360 xgboost            [tuned] fold 10 seed 2: ROC 0.7182  PR 0.3679  lift 2.78  (2,685,530 train rows, 23s)
+T360 catboost           [tuned] fold 10 seed 0: ROC 0.7118  PR 0.3572  lift 2.70  (2,685,530 train rows, 98s)
+T360 catboost           [tuned] fold 10 seed 1: ROC 0.7124  PR 0.3575  lift 2.70  (2,685,530 train rows, 98s)
+T360 catboost           [tuned] fold 10 seed 2: ROC 0.7122  PR 0.3575  lift 2.70  (2,685,530 train rows, 101s)
+T360 majority           [tuned] fold 11 seed 0: ROC 0.5000  PR 0.1579  lift 1.00  (2,991,357 train rows, 1s)
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T360 logreg             [tuned] fold 11 seed 0: ROC 0.6429  PR 0.2534  lift 1.61  (2,991,357 train rows, 62s)
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T360 logreg             [tuned] fold 11 seed 1: ROC 0.6429  PR 0.2534  lift 1.60  (2,991,357 train rows, 53s)
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T360 logreg             [tuned] fold 11 seed 2: ROC 0.6428  PR 0.2533  lift 1.60  (2,991,357 train rows, 59s)
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T360 pca_logreg         [tuned] fold 11 seed 0: ROC 0.6382  PR 0.2470  lift 1.56  (2,991,357 train rows, 44s)
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T360 pca_logreg         [tuned] fold 11 seed 1: ROC 0.6382  PR 0.2470  lift 1.56  (2,991,357 train rows, 38s)
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T360 pca_logreg         [tuned] fold 11 seed 2: ROC 0.6382  PR 0.2470  lift 1.56  (2,991,357 train rows, 33s)
+T360 decision_tree      [tuned] fold 11 seed 0: ROC 0.6812  PR 0.3549  lift 2.25  (2,991,357 train rows, 61s)
+T360 decision_tree      [tuned] fold 11 seed 1: ROC 0.6812  PR 0.3549  lift 2.25  (2,991,357 train rows, 64s)
+T360 decision_tree      [tuned] fold 11 seed 2: ROC 0.6811  PR 0.3553  lift 2.25  (2,991,357 train rows, 77s)
+T360 xgboost            [tuned] fold 11 seed 0: ROC 0.7292  PR 0.4080  lift 2.58  (2,991,357 train rows, 28s)
+T360 xgboost            [tuned] fold 11 seed 1: ROC 0.7288  PR 0.4077  lift 2.58  (2,991,357 train rows, 27s)
+T360 xgboost            [tuned] fold 11 seed 2: ROC 0.7290  PR 0.4084  lift 2.59  (2,991,357 train rows, 26s)
+T360 catboost           [tuned] fold 11 seed 0: ROC 0.7254  PR 0.4030  lift 2.55  (2,991,357 train rows, 113s)
+T360 catboost           [tuned] fold 11 seed 1: ROC 0.7254  PR 0.4028  lift 2.55  (2,991,357 train rows, 110s)
+T360 catboost           [tuned] fold 11 seed 2: ROC 0.7256  PR 0.4026  lift 2.55  (2,991,357 train rows, 112s)
+
+checkpoint         model variant         roc_auc          pr_auc         pr_lift  runs
+       T30      catboost   tuned 0.8522 +/- 0.0108 0.6978 +/- 0.0501 4.1758 +/- 0.6554    15
+       T30       xgboost   tuned 0.8521 +/- 0.0107 0.6985 +/- 0.0501 4.1801 +/- 0.6563    15
+       T30 decision_tree   tuned 0.8334 +/- 0.0116 0.6702 +/- 0.0519 4.0057 +/- 0.6081    15
+       T30        logreg   tuned 0.8131 +/- 0.0130 0.6310 +/- 0.0575 3.7607 +/- 0.5244    15
+       T30    pca_logreg   tuned 0.8111 +/- 0.0131 0.6281 +/- 0.0576 3.7428 +/- 0.5197    15
+       T30      majority   tuned 0.5000 +/- 0.0000 0.1731 +/- 0.0444 1.0000 +/- 0.0000     5
+      T360       xgboost   tuned 0.7299 +/- 0.0088 0.4269 +/- 0.0598 2.5177 +/- 0.2350    15
+      T360      catboost   tuned 0.7245 +/- 0.0095 0.4184 +/- 0.0609 2.4649 +/- 0.2180    15
+      T360 decision_tree   tuned 0.6922 +/- 0.0149 0.3806 +/- 0.0612 2.2353 +/- 0.1692    15
+      T360        logreg   tuned 0.6465 +/- 0.0161 0.2724 +/- 0.0673 1.5703 +/- 0.0326    15
+      T360    pca_logreg   tuned 0.6403 +/- 0.0148 0.2665 +/- 0.0668 1.5356 +/- 0.0340    15
+      T360      majority   tuned 0.5000 +/- 0.0000 0.1731 +/- 0.0444 1.0000 +/- 0.0000     5

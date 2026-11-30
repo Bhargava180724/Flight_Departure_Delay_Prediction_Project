@@ -1,0 +1,355 @@
+tuning ['logreg', 'pca_logreg', 'decision_tree', 'random_forest'] on ['T360']: 40 trials per model, TPE seed 0
+
+=== T360: fold tune_6, train until 2015-05-31 (1,445,375 rows), validate 2015-06-01..2015-07-01 (309,989 rows)
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T360 logreg             untuned June: ROC 0.6587  PR 0.3909  (17s)
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T360 logreg             trial   1/40: ROC 0.6587 (best 0.6587, untuned 0.6587)  21s
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T360 logreg             trial   2/40: ROC 0.6587 (best 0.6587, untuned 0.6587)  20s
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T360 logreg             trial   3/40: ROC 0.6586 (best 0.6587, untuned 0.6587)  20s
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T360 logreg             trial   4/40: ROC 0.6587 (best 0.6587, untuned 0.6587)  22s
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T360 logreg             trial   5/40: ROC 0.6587 (best 0.6587, untuned 0.6587)  22s
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T360 logreg             trial   6/40: ROC 0.6586 (best 0.6587, untuned 0.6587)  17s
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T360 logreg             trial   7/40: ROC 0.6587 (best 0.6587, untuned 0.6587)  20s
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T360 logreg             trial   8/40: ROC 0.6587 (best 0.6587, untuned 0.6587)  17s
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T360 logreg             trial   9/40: ROC 0.6587 (best 0.6587, untuned 0.6587)  16s
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T360 logreg             trial  10/40: ROC 0.6587 (best 0.6587, untuned 0.6587)  18s
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T360 logreg             trial  11/40: ROC 0.6612 (best 0.6612, untuned 0.6587)  21s
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T360 logreg             trial  12/40: ROC 0.6611 (best 0.6612, untuned 0.6587)  22s
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T360 logreg             trial  13/40: ROC 0.6612 (best 0.6612, untuned 0.6587)  20s
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T360 logreg             trial  14/40: ROC 0.6612 (best 0.6612, untuned 0.6587)  19s
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T360 logreg             trial  15/40: ROC 0.6592 (best 0.6612, untuned 0.6587)  20s
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T360 logreg             trial  16/40: ROC 0.6591 (best 0.6612, untuned 0.6587)  16s
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T360 logreg             trial  17/40: ROC 0.6591 (best 0.6612, untuned 0.6587)  18s
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T360 logreg             trial  18/40: ROC 0.6599 (best 0.6612, untuned 0.6587)  21s
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T360 logreg             trial  19/40: ROC 0.6591 (best 0.6612, untuned 0.6587)  20s
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T360 logreg             trial  20/40: ROC 0.6602 (best 0.6612, untuned 0.6587)  20s
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T360 logreg             trial  21/40: ROC 0.6590 (best 0.6612, untuned 0.6587)  19s
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T360 logreg             trial  22/40: ROC 0.6612 (best 0.6612, untuned 0.6587)  22s
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T360 logreg             trial  23/40: ROC 0.6599 (best 0.6612, untuned 0.6587)  22s
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T360 logreg             trial  24/40: ROC 0.6614 (best 0.6614, untuned 0.6587)  22s
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T360 logreg             trial  25/40: ROC 0.6616 (best 0.6616, untuned 0.6587)  22s
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T360 logreg             trial  26/40: ROC 0.6588 (best 0.6616, untuned 0.6587)  15s
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T360 logreg             trial  27/40: ROC 0.6596 (best 0.6616, untuned 0.6587)  15s
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T360 logreg             trial  28/40: ROC 0.6602 (best 0.6616, untuned 0.6587)  20s
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T360 logreg             trial  29/40: ROC 0.6594 (best 0.6616, untuned 0.6587)  20s
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T360 logreg             trial  30/40: ROC 0.6588 (best 0.6616, untuned 0.6587)  17s
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T360 logreg             trial  31/40: ROC 0.6616 (best 0.6616, untuned 0.6587)  19s
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T360 logreg             trial  32/40: ROC 0.6616 (best 0.6616, untuned 0.6587)  17s
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T360 logreg             trial  33/40: ROC 0.6603 (best 0.6616, untuned 0.6587)  22s
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T360 logreg             trial  34/40: ROC 0.6617 (best 0.6617, untuned 0.6587)  20s
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T360 logreg             trial  35/40: ROC 0.6603 (best 0.6617, untuned 0.6587)  19s
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T360 logreg             trial  36/40: ROC 0.6615 (best 0.6617, untuned 0.6587)  20s
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T360 logreg             trial  37/40: ROC 0.6594 (best 0.6617, untuned 0.6587)  18s
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T360 logreg             trial  38/40: ROC 0.6606 (best 0.6617, untuned 0.6587)  21s
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T360 logreg             trial  39/40: ROC 0.6596 (best 0.6617, untuned 0.6587)  20s
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T360 logreg             trial  40/40: ROC 0.6606 (best 0.6617, untuned 0.6587)  20s
+T360 logreg             BEST ROC 0.6617 vs untuned 0.6587 (gain +0.0030): {'C': 0.0010040318607209152}
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T360 pca_logreg         untuned June: ROC 0.6460  PR 0.3744  (14s)
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T360 pca_logreg         trial   1/40: ROC 0.6348 (best 0.6348, untuned 0.6460)  12s
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T360 pca_logreg         trial   2/40: ROC 0.6348 (best 0.6348, untuned 0.6460)  12s
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T360 pca_logreg         trial   3/40: ROC 0.6339 (best 0.6348, untuned 0.6460)  12s
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T360 pca_logreg         trial   4/40: ROC 0.6388 (best 0.6388, untuned 0.6460)  8s
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T360 pca_logreg         trial   5/40: ROC 0.6589 (best 0.6589, untuned 0.6460)  11s
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T360 pca_logreg         trial   6/40: ROC 0.6460 (best 0.6589, untuned 0.6460)  13s
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T360 pca_logreg         trial   7/40: ROC 0.6348 (best 0.6589, untuned 0.6460)  12s
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T360 pca_logreg         trial   8/40: ROC 0.6267 (best 0.6589, untuned 0.6460)  14s
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T360 pca_logreg         trial   9/40: ROC 0.6233 (best 0.6589, untuned 0.6460)  9s
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T360 pca_logreg         trial  10/40: ROC 0.6461 (best 0.6589, untuned 0.6460)  13s
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T360 pca_logreg         trial  11/40: ROC 0.6590 (best 0.6590, untuned 0.6460)  13s
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T360 pca_logreg         trial  12/40: ROC 0.6530 (best 0.6590, untuned 0.6460)  13s
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T360 pca_logreg         trial  13/40: ROC 0.6589 (best 0.6590, untuned 0.6460)  17s
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T360 pca_logreg         trial  14/40: ROC 0.6591 (best 0.6591, untuned 0.6460)  12s
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T360 pca_logreg         trial  15/40: ROC 0.6382 (best 0.6591, untuned 0.6460)  9s
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T360 pca_logreg         trial  16/40: ROC 0.6616 (best 0.6616, untuned 0.6460)  14s
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T360 pca_logreg         trial  17/40: ROC 0.6348 (best 0.6616, untuned 0.6460)  12s
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T360 pca_logreg         trial  18/40: ROC 0.6591 (best 0.6616, untuned 0.6460)  16s
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T360 pca_logreg         trial  19/40: ROC 0.6526 (best 0.6616, untuned 0.6460)  9s
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T360 pca_logreg         trial  20/40: ROC 0.6351 (best 0.6616, untuned 0.6460)  11s
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T360 pca_logreg         trial  21/40: ROC 0.6348 (best 0.6616, untuned 0.6460)  12s
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T360 pca_logreg         trial  22/40: ROC 0.6590 (best 0.6616, untuned 0.6460)  14s
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T360 pca_logreg         trial  23/40: ROC 0.6579 (best 0.6616, untuned 0.6460)  15s
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T360 pca_logreg         trial  24/40: ROC 0.6531 (best 0.6616, untuned 0.6460)  10s
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T360 pca_logreg         trial  25/40: ROC 0.6531 (best 0.6616, untuned 0.6460)  9s
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T360 pca_logreg         trial  26/40: ROC 0.6382 (best 0.6616, untuned 0.6460)  10s
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T360 pca_logreg         trial  27/40: ROC 0.6293 (best 0.6616, untuned 0.6460)  8s
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T360 pca_logreg         trial  28/40: ROC 0.6460 (best 0.6616, untuned 0.6460)  10s
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T360 pca_logreg         trial  29/40: ROC 0.6339 (best 0.6616, untuned 0.6460)  9s
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T360 pca_logreg         trial  30/40: ROC 0.6339 (best 0.6616, untuned 0.6460)  8s
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T360 pca_logreg         trial  31/40: ROC 0.6590 (best 0.6616, untuned 0.6460)  12s
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T360 pca_logreg         trial  32/40: ROC 0.6589 (best 0.6616, untuned 0.6460)  9s
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T360 pca_logreg         trial  33/40: ROC 0.6382 (best 0.6616, untuned 0.6460)  13s
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T360 pca_logreg         trial  34/40: ROC 0.6590 (best 0.6616, untuned 0.6460)  11s
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T360 pca_logreg         trial  35/40: ROC 0.6590 (best 0.6616, untuned 0.6460)  9s
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T360 pca_logreg         trial  36/40: ROC 0.6525 (best 0.6616, untuned 0.6460)  11s
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T360 pca_logreg         trial  37/40: ROC 0.6531 (best 0.6616, untuned 0.6460)  12s
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T360 pca_logreg         trial  38/40: ROC 0.6348 (best 0.6616, untuned 0.6460)  8s
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T360 pca_logreg         trial  39/40: ROC 0.6348 (best 0.6616, untuned 0.6460)  11s
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+T360 pca_logreg         trial  40/40: ROC 0.6349 (best 0.6616, untuned 0.6460)  10s
+T360 pca_logreg         BEST ROC 0.6616 vs untuned 0.6460 (gain +0.0156): {'pca__n_components': 0.9893572555480543, 'C': 0.001347350238339561}
+T360 decision_tree      untuned June: ROC 0.7087  PR 0.4865  (23s)
+T360 decision_tree      trial   1/40: ROC 0.6792 (best 0.6792, untuned 0.7087)  20s
+T360 decision_tree      trial   2/40: ROC 0.6761 (best 0.6792, untuned 0.7087)  22s
+T360 decision_tree      trial   3/40: ROC 0.6706 (best 0.6792, untuned 0.7087)  19s
+T360 decision_tree      trial   4/40: ROC 0.6792 (best 0.6792, untuned 0.7087)  22s
+T360 decision_tree      trial   5/40: ROC 0.7001 (best 0.7001, untuned 0.7087)  20s
+T360 decision_tree      trial   6/40: ROC 0.6706 (best 0.7001, untuned 0.7087)  11s
+T360 decision_tree      trial   7/40: ROC 0.6706 (best 0.7001, untuned 0.7087)  22s
+T360 decision_tree      trial   8/40: ROC 0.6706 (best 0.7001, untuned 0.7087)  25s
+T360 decision_tree      trial   9/40: ROC 0.6888 (best 0.7001, untuned 0.7087)  12s
+T360 decision_tree      trial  10/40: ROC 0.6827 (best 0.7001, untuned 0.7087)  22s
+T360 decision_tree      trial  11/40: ROC 0.7074 (best 0.7074, untuned 0.7087)  22s
+T360 decision_tree      trial  12/40: ROC 0.6883 (best 0.7074, untuned 0.7087)  21s
+T360 decision_tree      trial  13/40: ROC 0.6888 (best 0.7074, untuned 0.7087)  19s
+T360 decision_tree      trial  14/40: ROC 0.6881 (best 0.7074, untuned 0.7087)  22s
+T360 decision_tree      trial  15/40: ROC 0.7093 (best 0.7093, untuned 0.7087)  20s
+T360 decision_tree      trial  16/40: ROC 0.6860 (best 0.7093, untuned 0.7087)  19s
+T360 decision_tree      trial  17/40: ROC 0.7021 (best 0.7093, untuned 0.7087)  21s
+T360 decision_tree      trial  18/40: ROC 0.7046 (best 0.7093, untuned 0.7087)  17s
+T360 decision_tree      trial  19/40: ROC 0.6827 (best 0.7093, untuned 0.7087)  21s
+T360 decision_tree      trial  20/40: ROC 0.6883 (best 0.7093, untuned 0.7087)  23s
+T360 decision_tree      trial  21/40: ROC 0.6848 (best 0.7093, untuned 0.7087)  14s
+T360 decision_tree      trial  22/40: ROC 0.7124 (best 0.7124, untuned 0.7087)  20s
+T360 decision_tree      trial  23/40: ROC 0.6861 (best 0.7124, untuned 0.7087)  21s
+T360 decision_tree      trial  24/40: ROC 0.7139 (best 0.7139, untuned 0.7087)  20s
+T360 decision_tree      trial  25/40: ROC 0.7072 (best 0.7139, untuned 0.7087)  20s
+T360 decision_tree      trial  26/40: ROC 0.7104 (best 0.7139, untuned 0.7087)  23s
+T360 decision_tree      trial  27/40: ROC 0.6862 (best 0.7139, untuned 0.7087)  23s
+T360 decision_tree      trial  28/40: ROC 0.7128 (best 0.7139, untuned 0.7087)  31s
+T360 decision_tree      trial  29/40: ROC 0.7041 (best 0.7139, untuned 0.7087)  31s
+T360 decision_tree      trial  30/40: ROC 0.6827 (best 0.7139, untuned 0.7087)  25s
+T360 decision_tree      trial  31/40: ROC 0.6867 (best 0.7139, untuned 0.7087)  21s
+T360 decision_tree      trial  32/40: ROC 0.6861 (best 0.7139, untuned 0.7087)  16s
+T360 decision_tree      trial  33/40: ROC 0.6918 (best 0.7139, untuned 0.7087)  22s
+T360 decision_tree      trial  34/40: ROC 0.6897 (best 0.7139, untuned 0.7087)  22s
+T360 decision_tree      trial  35/40: ROC 0.7055 (best 0.7139, untuned 0.7087)  31s
+T360 decision_tree      trial  36/40: ROC 0.7056 (best 0.7139, untuned 0.7087)  23s
+T360 decision_tree      trial  37/40: ROC 0.6867 (best 0.7139, untuned 0.7087)  22s
+T360 decision_tree      trial  38/40: ROC 0.7139 (best 0.7139, untuned 0.7087)  23s
+T360 decision_tree      trial  39/40: ROC 0.7072 (best 0.7139, untuned 0.7087)  17s
+T360 decision_tree      trial  40/40: ROC 0.6985 (best 0.7139, untuned 0.7087)  24s
+T360 decision_tree      BEST ROC 0.7139 vs untuned 0.7087 (gain +0.0052): {'max_depth': 14, 'min_samples_leaf': 306, 'ccp_alpha': 3.076440550125704e-06}
+T360 random_forest      untuned June: ROC 0.7299  PR 0.5146  (123s)
+T360 random_forest      trial   1/40: ROC 0.7329 (best 0.7329, untuned 0.7299)  339s
+T360 random_forest      trial   2/40: ROC 0.7277 (best 0.7329, untuned 0.7299)  161s
+T360 random_forest      trial   3/40: ROC 0.7324 (best 0.7329, untuned 0.7299)  357s
+T360 random_forest      trial   4/40: ROC 0.7245 (best 0.7329, untuned 0.7299)  166s
+T360 random_forest      trial   5/40: ROC 0.7302 (best 0.7329, untuned 0.7299)  97s
+T360 random_forest      trial   6/40: ROC 0.7334 (best 0.7334, untuned 0.7299)  327s
+T360 random_forest      trial   7/40: ROC 0.7250 (best 0.7334, untuned 0.7299)  194s
+T360 random_forest      trial   8/40: ROC 0.7137 (best 0.7334, untuned 0.7299)  169s
+T360 random_forest      trial   9/40: ROC 0.7287 (best 0.7334, untuned 0.7299)  202s
+T360 random_forest      trial  10/40: ROC 0.7199 (best 0.7334, untuned 0.7299)  141s
+T360 random_forest      trial  11/40: ROC 0.7338 (best 0.7338, untuned 0.7299)  676s
+T360 random_forest      trial  12/40: ROC 0.7332 (best 0.7338, untuned 0.7299)  723s
+T360 random_forest      trial  13/40: ROC 0.7335 (best 0.7338, untuned 0.7299)  363s
+T360 random_forest      trial  14/40: ROC 0.7332 (best 0.7338, untuned 0.7299)  690s
+T360 random_forest      trial  15/40: ROC 0.7336 (best 0.7338, untuned 0.7299)  436s
+T360 random_forest      trial  16/40: ROC 0.7337 (best 0.7338, untuned 0.7299)  333s
+T360 random_forest      trial  17/40: ROC 0.7332 (best 0.7338, untuned 0.7299)  337s
+T360 random_forest      trial  18/40: ROC 0.7339 (best 0.7339, untuned 0.7299)  442s
+T360 random_forest      trial  19/40: ROC 0.7329 (best 0.7339, untuned 0.7299)  342s
+T360 random_forest      trial  20/40: ROC 0.7329 (best 0.7339, untuned 0.7299)  315s
+T360 random_forest      trial  21/40: ROC 0.7319 (best 0.7339, untuned 0.7299)  114s
+T360 random_forest      trial  22/40: ROC 0.7313 (best 0.7339, untuned 0.7299)  125s
+T360 random_forest      trial  23/40: ROC 0.7320 (best 0.7339, untuned 0.7299)  125s
+T360 random_forest      trial  24/40: ROC 0.7328 (best 0.7339, untuned 0.7299)  318s
+T360 random_forest      trial  25/40: ROC 0.7327 (best 0.7339, untuned 0.7299)  150s
+T360 random_forest      trial  26/40: ROC 0.7332 (best 0.7339, untuned 0.7299)  374s
+T360 random_forest      trial  27/40: ROC 0.7325 (best 0.7339, untuned 0.7299)  180s
+T360 random_forest      trial  28/40: ROC 0.7335 (best 0.7339, untuned 0.7299)  218s
+T360 random_forest      trial  29/40: ROC 0.7337 (best 0.7339, untuned 0.7299)  317s
+T360 random_forest      trial  30/40: ROC 0.7322 (best 0.7339, untuned 0.7299)  264s
+T360 random_forest      trial  31/40: ROC 0.7339 (best 0.7339, untuned 0.7299)  318s
+T360 random_forest      trial  32/40: ROC 0.7338 (best 0.7339, untuned 0.7299)  330s
+T360 random_forest      trial  33/40: ROC 0.7338 (best 0.7339, untuned 0.7299)  340s
+T360 random_forest      trial  34/40: ROC 0.7335 (best 0.7339, untuned 0.7299)  303s
+T360 random_forest      trial  35/40: ROC 0.7321 (best 0.7339, untuned 0.7299)  128s
+T360 random_forest      trial  36/40: ROC 0.7332 (best 0.7339, untuned 0.7299)  264s
+T360 random_forest      trial  37/40: ROC 0.7330 (best 0.7339, untuned 0.7299)  176s
+T360 random_forest      trial  38/40: ROC 0.7316 (best 0.7339, untuned 0.7299)  125s
+T360 random_forest      trial  39/40: ROC 0.7335 (best 0.7339, untuned 0.7299)  291s
+T360 random_forest      trial  40/40: ROC 0.7332 (best 0.7339, untuned 0.7299)  341s
+T360 random_forest      BEST ROC 0.7339 vs untuned 0.7299 (gain +0.0040): {'n_estimators': 450, 'max_depth': 21, 'min_samples_leaf': 30, 'max_features': 0.5}
+
+checkpoint             model  n_trials  untuned_roc_june  tuned_roc_june  gain_roc  untuned_pr_june  tuned_pr_june
+       T30          adaboost        40            0.8492          0.8538    0.0046           0.7469         0.7582
+       T30          catboost        40            0.8660          0.8671    0.0012           0.7767         0.7784
+       T30     decision_tree        40            0.8435          0.8477    0.0043           0.7446         0.7520
+       T30 gradient_boosting        40            0.8568          0.8598    0.0029           0.7638         0.7679
+       T30          lightgbm        40            0.8654          0.8673    0.0019           0.7770         0.7791
+       T30            logreg        40            0.8337          0.8338    0.0001           0.7253         0.7250
+       T30        pca_logreg        40            0.8268          0.8321    0.0052           0.7107         0.7224
+       T30     random_forest        40            0.8560          0.8585    0.0025           0.7607         0.7667
+       T30           xgboost        40            0.8645          0.8669    0.0024           0.7752         0.7782
+      T360          adaboost        40            0.7206          0.7263    0.0057           0.5024         0.5081
+      T360          catboost        40            0.7380          0.7424    0.0043           0.5162         0.5305
+      T360     decision_tree        40            0.7087          0.7139    0.0052           0.4865         0.4927
+      T360 gradient_boosting        40            0.7289          0.7338    0.0049           0.5107         0.5196
+      T360          lightgbm        40            0.7422          0.7464    0.0042           0.5301         0.5375
+      T360            logreg        40            0.6587          0.6617    0.0030           0.3909         0.3945
+      T360        pca_logreg        40            0.6460          0.6616    0.0156           0.3744         0.3977
+      T360     random_forest        40            0.7299          0.7339    0.0040           0.5146         0.5198
+      T360           xgboost        40            0.7421          0.7466    0.0045           0.5310         0.5383

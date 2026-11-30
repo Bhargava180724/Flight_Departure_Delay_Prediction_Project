@@ -1,0 +1,6 @@
+T360 gradient_boosting fold 7: 492s
+T360 gradient_boosting fold 8: 561s
+T360 gradient_boosting fold 9: 625s
+T360 gradient_boosting fold 10: 560s
+T360 gradient_boosting fold 11: 803s
+saved /home/user35/ml_project/Flight_Departure_Delay_Prediction/results/analysis/oof_models/T360_gradient_boosting.parquet

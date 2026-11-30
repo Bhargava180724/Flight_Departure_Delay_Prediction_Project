@@ -1,0 +1,32 @@
+{
+  "rows": 5819079,
+  "late_rate": 0.1842318161626546,
+  "unmapped_rows": 486165,
+  "top_origins": [
+    "ATL",
+    "ORD",
+    "DFW",
+    "DEN",
+    "LAX",
+    "SFO",
+    "PHX",
+    "IAH",
+    "LAS",
+    "MSP",
+    "MCO",
+    "SEA",
+    "DTW",
+    "BOS",
+    "EWR",
+    "CLT",
+    "LGA",
+    "SLC",
+    "JFK",
+    "BWI",
+    "MDW",
+    "DCA",
+    "FLL",
+    "SAN",
+    "MIA"
+  ]
+}

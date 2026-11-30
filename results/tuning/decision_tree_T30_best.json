@@ -1,0 +1,13 @@
+{
+  "model": "decision_tree",
+  "checkpoint": "T30",
+  "n_trials": 40,
+  "trial": 37,
+  "roc_auc": 0.8477408094833021,
+  "pr_auc": 0.751995010478766,
+  "params": {
+    "max_depth": 14,
+    "min_samples_leaf": 306,
+    "ccp_alpha": 3.076440550125704e-06
+  }
+}

@@ -1,0 +1,191 @@
+tuning ['xgboost', 'catboost'] on ['T30', 'T360']: 40 trials per model, TPE seed 0
+
+=== T30: fold tune_6, train until 2015-05-31 (1,445,362 rows), validate 2015-06-01..2015-07-01 (309,988 rows)
+/home/user35/ml_project/Flight_Departure_Delay_Prediction/.venv312/lib64/python3.12/site-packages/xgboost/core.py:569: UserWarning: [18:56:59] WARNING: /__w/xgboost/xgboost/src/common/error_msg.cc:62: Falling back to prediction using DMatrix due to mismatched devices. This might lead to higher memory usage and slower performance. XGBoost is running on: cuda:0, while the input data is on: cpu.
+Potential solutions:
+- Use a data structure that matches the device ordinal in the booster.
+- Set the device for booster before call to inplace_predict.
+
+This warning will only be shown once.
+
+  return func(**kwargs)
+T30 xgboost            untuned June: ROC 0.8645  PR 0.7752  (7s)
+T30 xgboost            trial   1/40: ROC 0.8601 (best 0.8601, untuned 0.8645)  13s
+T30 xgboost            trial   2/40: ROC 0.8585 (best 0.8601, untuned 0.8645)  12s
+T30 xgboost            trial   3/40: ROC 0.8539 (best 0.8601, untuned 0.8645)  4s
+T30 xgboost            trial   4/40: ROC 0.8645 (best 0.8645, untuned 0.8645)  20s
+T30 xgboost            trial   5/40: ROC 0.8638 (best 0.8645, untuned 0.8645)  6s
+T30 xgboost            trial   6/40: ROC 0.8646 (best 0.8646, untuned 0.8645)  12s
+T30 xgboost            trial   7/40: ROC 0.8659 (best 0.8659, untuned 0.8645)  15s
+T30 xgboost            trial   8/40: ROC 0.8656 (best 0.8659, untuned 0.8645)  6s
+T30 xgboost            trial   9/40: ROC 0.8659 (best 0.8659, untuned 0.8645)  11s
+T30 xgboost            trial  10/40: ROC 0.8608 (best 0.8659, untuned 0.8645)  6s
+T30 xgboost            trial  11/40: ROC 0.8627 (best 0.8659, untuned 0.8645)  17s
+T30 xgboost            trial  12/40: ROC 0.8665 (best 0.8665, untuned 0.8645)  21s
+T30 xgboost            trial  13/40: ROC 0.8669 (best 0.8669, untuned 0.8645)  22s
+T30 xgboost            trial  14/40: ROC 0.8657 (best 0.8669, untuned 0.8645)  15s
+T30 xgboost            trial  15/40: ROC 0.8647 (best 0.8669, untuned 0.8645)  21s
+T30 xgboost            trial  16/40: ROC 0.8657 (best 0.8669, untuned 0.8645)  13s
+T30 xgboost            trial  17/40: ROC 0.8631 (best 0.8669, untuned 0.8645)  13s
+T30 xgboost            trial  18/40: ROC 0.8662 (best 0.8669, untuned 0.8645)  23s
+T30 xgboost            trial  19/40: ROC 0.8655 (best 0.8669, untuned 0.8645)  12s
+T30 xgboost            trial  20/40: ROC 0.8666 (best 0.8669, untuned 0.8645)  24s
+T30 xgboost            trial  21/40: ROC 0.8668 (best 0.8669, untuned 0.8645)  23s
+T30 xgboost            trial  22/40: ROC 0.8664 (best 0.8669, untuned 0.8645)  16s
+T30 xgboost            trial  23/40: ROC 0.8667 (best 0.8669, untuned 0.8645)  21s
+T30 xgboost            trial  24/40: ROC 0.8664 (best 0.8669, untuned 0.8645)  19s
+T30 xgboost            trial  25/40: ROC 0.8665 (best 0.8669, untuned 0.8645)  16s
+T30 xgboost            trial  26/40: ROC 0.8665 (best 0.8669, untuned 0.8645)  20s
+T30 xgboost            trial  27/40: ROC 0.8661 (best 0.8669, untuned 0.8645)  21s
+T30 xgboost            trial  28/40: ROC 0.8659 (best 0.8669, untuned 0.8645)  13s
+T30 xgboost            trial  29/40: ROC 0.8663 (best 0.8669, untuned 0.8645)  14s
+T30 xgboost            trial  30/40: ROC 0.8665 (best 0.8669, untuned 0.8645)  16s
+T30 xgboost            trial  31/40: ROC 0.8666 (best 0.8669, untuned 0.8645)  22s
+T30 xgboost            trial  32/40: ROC 0.8668 (best 0.8669, untuned 0.8645)  21s
+T30 xgboost            trial  33/40: ROC 0.8665 (best 0.8669, untuned 0.8645)  20s
+T30 xgboost            trial  34/40: ROC 0.8663 (best 0.8669, untuned 0.8645)  18s
+T30 xgboost            trial  35/40: ROC 0.8665 (best 0.8669, untuned 0.8645)  18s
+T30 xgboost            trial  36/40: ROC 0.8662 (best 0.8669, untuned 0.8645)  20s
+T30 xgboost            trial  37/40: ROC 0.8666 (best 0.8669, untuned 0.8645)  18s
+T30 xgboost            trial  38/40: ROC 0.8666 (best 0.8669, untuned 0.8645)  18s
+T30 xgboost            trial  39/40: ROC 0.8662 (best 0.8669, untuned 0.8645)  19s
+T30 xgboost            trial  40/40: ROC 0.8666 (best 0.8669, untuned 0.8645)  19s
+T30 xgboost            BEST ROC 0.8669 vs untuned 0.8645 (gain +0.0024): {'n_estimators': 1010, 'learning_rate': 0.011296279936373846, 'max_depth': 10, 'min_child_weight': 4.338483484061694, 'subsample': 0.5780923204708885, 'colsample_bytree': 0.5593632732502624, 'reg_lambda': 0.003818479953504422}
+T30 catboost           untuned June: ROC 0.8660  PR 0.7767  (50s)
+T30 catboost           trial   1/40: ROC 0.8657 (best 0.8657, untuned 0.8660)  66s
+T30 catboost           trial   2/40: ROC 0.8663 (best 0.8663, untuned 0.8660)  45s
+T30 catboost           trial   3/40: ROC 0.8666 (best 0.8666, untuned 0.8660)  101s
+T30 catboost           trial   4/40: ROC 0.8639 (best 0.8666, untuned 0.8660)  25s
+T30 catboost           trial   5/40: ROC 0.8657 (best 0.8666, untuned 0.8660)  23s
+T30 catboost           trial   6/40: ROC 0.8647 (best 0.8666, untuned 0.8660)  62s
+T30 catboost           trial   7/40: ROC 0.8636 (best 0.8666, untuned 0.8660)  14s
+T30 catboost           trial   8/40: ROC 0.8641 (best 0.8666, untuned 0.8660)  28s
+T30 catboost           trial   9/40: ROC 0.8637 (best 0.8666, untuned 0.8660)  22s
+T30 catboost           trial  10/40: ROC 0.8657 (best 0.8666, untuned 0.8660)  93s
+T30 catboost           trial  11/40: ROC 0.8654 (best 0.8666, untuned 0.8660)  77s
+T30 catboost           trial  12/40: ROC 0.8666 (best 0.8666, untuned 0.8660)  104s
+T30 catboost           trial  13/40: ROC 0.8667 (best 0.8667, untuned 0.8660)  129s
+T30 catboost           trial  14/40: ROC 0.8664 (best 0.8667, untuned 0.8660)  70s
+T30 catboost           trial  15/40: ROC 0.8668 (best 0.8668, untuned 0.8660)  376s
+T30 catboost           trial  16/40: ROC 0.8668 (best 0.8668, untuned 0.8660)  439s
+T30 catboost           trial  17/40: ROC 0.8661 (best 0.8668, untuned 0.8660)  301s
+T30 catboost           trial  18/40: ROC 0.8667 (best 0.8668, untuned 0.8660)  433s
+T30 catboost           trial  19/40: ROC 0.8669 (best 0.8669, untuned 0.8660)  406s
+T30 catboost           trial  20/40: ROC 0.8667 (best 0.8669, untuned 0.8660)  342s
+T30 catboost           trial  21/40: ROC 0.8661 (best 0.8669, untuned 0.8660)  274s
+T30 catboost           trial  22/40: ROC 0.8669 (best 0.8669, untuned 0.8660)  434s
+T30 catboost           trial  23/40: ROC 0.8659 (best 0.8669, untuned 0.8660)  279s
+T30 catboost           trial  24/40: ROC 0.8667 (best 0.8669, untuned 0.8660)  480s
+T30 catboost           trial  25/40: ROC 0.8670 (best 0.8670, untuned 0.8660)  480s
+T30 catboost           trial  26/40: ROC 0.8662 (best 0.8670, untuned 0.8660)  251s
+T30 catboost           trial  27/40: ROC 0.8665 (best 0.8670, untuned 0.8660)  349s
+T30 catboost           trial  28/40: ROC 0.8667 (best 0.8670, untuned 0.8660)  375s
+T30 catboost           trial  29/40: ROC 0.8670 (best 0.8670, untuned 0.8660)  372s
+T30 catboost           trial  30/40: ROC 0.8668 (best 0.8670, untuned 0.8660)  384s
+T30 catboost           trial  31/40: ROC 0.8670 (best 0.8670, untuned 0.8660)  519s
+T30 catboost           trial  32/40: ROC 0.8669 (best 0.8670, untuned 0.8660)  333s
+T30 catboost           trial  33/40: ROC 0.8671 (best 0.8671, untuned 0.8660)  194s
+T30 catboost           trial  34/40: ROC 0.8667 (best 0.8671, untuned 0.8660)  145s
+T30 catboost           trial  35/40: ROC 0.8670 (best 0.8671, untuned 0.8660)  157s
+T30 catboost           trial  36/40: ROC 0.8665 (best 0.8671, untuned 0.8660)  122s
+T30 catboost           trial  37/40: ROC 0.8669 (best 0.8671, untuned 0.8660)  158s
+T30 catboost           trial  38/40: ROC 0.8666 (best 0.8671, untuned 0.8660)  112s
+T30 catboost           trial  39/40: ROC 0.8665 (best 0.8671, untuned 0.8660)  101s
+T30 catboost           trial  40/40: ROC 0.8668 (best 0.8671, untuned 0.8660)  126s
+T30 catboost           BEST ROC 0.8671 vs untuned 0.8660 (gain +0.0012): {'iterations': 1480, 'learning_rate': 0.036615446607277904, 'depth': 10, 'l2_leaf_reg': 18.339645236330764}
+
+=== T360: fold tune_6, train until 2015-05-31 (1,445,375 rows), validate 2015-06-01..2015-07-01 (309,989 rows)
+T360 xgboost            untuned June: ROC 0.7421  PR 0.5310  (7s)
+T360 xgboost            trial   1/40: ROC 0.7305 (best 0.7305, untuned 0.7421)  11s
+T360 xgboost            trial   2/40: ROC 0.7280 (best 0.7305, untuned 0.7421)  10s
+T360 xgboost            trial   3/40: ROC 0.7294 (best 0.7305, untuned 0.7421)  4s
+T360 xgboost            trial   4/40: ROC 0.7384 (best 0.7384, untuned 0.7421)  18s
+T360 xgboost            trial   5/40: ROC 0.7420 (best 0.7420, untuned 0.7421)  7s
+T360 xgboost            trial   6/40: ROC 0.7390 (best 0.7420, untuned 0.7421)  11s
+T360 xgboost            trial   7/40: ROC 0.7455 (best 0.7455, untuned 0.7421)  12s
+T360 xgboost            trial   8/40: ROC 0.7441 (best 0.7455, untuned 0.7421)  7s
+T360 xgboost            trial   9/40: ROC 0.7429 (best 0.7455, untuned 0.7421)  10s
+T360 xgboost            trial  10/40: ROC 0.7407 (best 0.7455, untuned 0.7421)  5s
+T360 xgboost            trial  11/40: ROC 0.7349 (best 0.7455, untuned 0.7421)  17s
+T360 xgboost            trial  12/40: ROC 0.7355 (best 0.7455, untuned 0.7421)  8s
+T360 xgboost            trial  13/40: ROC 0.7444 (best 0.7455, untuned 0.7421)  15s
+T360 xgboost            trial  14/40: ROC 0.7445 (best 0.7455, untuned 0.7421)  16s
+T360 xgboost            trial  15/40: ROC 0.7446 (best 0.7455, untuned 0.7421)  10s
+T360 xgboost            trial  16/40: ROC 0.7440 (best 0.7455, untuned 0.7421)  11s
+T360 xgboost            trial  17/40: ROC 0.7454 (best 0.7455, untuned 0.7421)  17s
+T360 xgboost            trial  18/40: ROC 0.7450 (best 0.7455, untuned 0.7421)  20s
+T360 xgboost            trial  19/40: ROC 0.7435 (best 0.7455, untuned 0.7421)  20s
+T360 xgboost            trial  20/40: ROC 0.7455 (best 0.7455, untuned 0.7421)  18s
+T360 xgboost            trial  21/40: ROC 0.7463 (best 0.7463, untuned 0.7421)  10s
+T360 xgboost            trial  22/40: ROC 0.7458 (best 0.7463, untuned 0.7421)  11s
+T360 xgboost            trial  23/40: ROC 0.7461 (best 0.7463, untuned 0.7421)  13s
+T360 xgboost            trial  24/40: ROC 0.7444 (best 0.7463, untuned 0.7421)  8s
+T360 xgboost            trial  25/40: ROC 0.7460 (best 0.7463, untuned 0.7421)  9s
+T360 xgboost            trial  26/40: ROC 0.7451 (best 0.7463, untuned 0.7421)  8s
+T360 xgboost            trial  27/40: ROC 0.7458 (best 0.7463, untuned 0.7421)  14s
+T360 xgboost            trial  28/40: ROC 0.7449 (best 0.7463, untuned 0.7421)  11s
+T360 xgboost            trial  29/40: ROC 0.7460 (best 0.7463, untuned 0.7421)  10s
+T360 xgboost            trial  30/40: ROC 0.7453 (best 0.7463, untuned 0.7421)  9s
+T360 xgboost            trial  31/40: ROC 0.7464 (best 0.7464, untuned 0.7421)  13s
+T360 xgboost            trial  32/40: ROC 0.7445 (best 0.7464, untuned 0.7421)  11s
+T360 xgboost            trial  33/40: ROC 0.7455 (best 0.7464, untuned 0.7421)  11s
+T360 xgboost            trial  34/40: ROC 0.7463 (best 0.7464, untuned 0.7421)  10s
+T360 xgboost            trial  35/40: ROC 0.7450 (best 0.7464, untuned 0.7421)  8s
+T360 xgboost            trial  36/40: ROC 0.7454 (best 0.7464, untuned 0.7421)  11s
+T360 xgboost            trial  37/40: ROC 0.7460 (best 0.7464, untuned 0.7421)  12s
+T360 xgboost            trial  38/40: ROC 0.7450 (best 0.7464, untuned 0.7421)  10s
+T360 xgboost            trial  39/40: ROC 0.7466 (best 0.7466, untuned 0.7421)  15s
+T360 xgboost            trial  40/40: ROC 0.7439 (best 0.7466, untuned 0.7421)  14s
+T360 xgboost            BEST ROC 0.7466 vs untuned 0.7421 (gain +0.0045): {'n_estimators': 887, 'learning_rate': 0.010066647918320461, 'max_depth': 10, 'min_child_weight': 75.35261881886058, 'subsample': 0.6200258185853166, 'colsample_bytree': 0.6013781485601658, 'reg_lambda': 0.05868575785182282}
+T360 catboost           untuned June: ROC 0.7380  PR 0.5162  (50s)
+T360 catboost           trial   1/40: ROC 0.7354 (best 0.7354, untuned 0.7380)  78s
+T360 catboost           trial   2/40: ROC 0.7366 (best 0.7366, untuned 0.7380)  55s
+T360 catboost           trial   3/40: ROC 0.7392 (best 0.7392, untuned 0.7380)  149s
+T360 catboost           trial   4/40: ROC 0.7331 (best 0.7392, untuned 0.7380)  41s
+T360 catboost           trial   5/40: ROC 0.7371 (best 0.7392, untuned 0.7380)  35s
+T360 catboost           trial   6/40: ROC 0.7333 (best 0.7392, untuned 0.7380)  99s
+T360 catboost           trial   7/40: ROC 0.7365 (best 0.7392, untuned 0.7380)  24s
+T360 catboost           trial   8/40: ROC 0.7368 (best 0.7392, untuned 0.7380)  46s
+T360 catboost           trial   9/40: ROC 0.7356 (best 0.7392, untuned 0.7380)  36s
+T360 catboost           trial  10/40: ROC 0.7373 (best 0.7392, untuned 0.7380)  137s
+T360 catboost           trial  11/40: ROC 0.7359 (best 0.7392, untuned 0.7380)  120s
+T360 catboost           trial  12/40: ROC 0.7395 (best 0.7395, untuned 0.7380)  155s
+T360 catboost           trial  13/40: ROC 0.7407 (best 0.7407, untuned 0.7380)  186s
+T360 catboost           trial  14/40: ROC 0.7414 (best 0.7414, untuned 0.7380)  157s
+T360 catboost           trial  15/40: ROC 0.7413 (best 0.7414, untuned 0.7380)  150s
+T360 catboost           trial  16/40: ROC 0.7422 (best 0.7422, untuned 0.7380)  209s
+T360 catboost           trial  17/40: ROC 0.7407 (best 0.7422, untuned 0.7380)  145s
+T360 catboost           trial  18/40: ROC 0.7413 (best 0.7422, untuned 0.7380)  113s
+T360 catboost           trial  19/40: ROC 0.7408 (best 0.7422, untuned 0.7380)  192s
+T360 catboost           trial  20/40: ROC 0.7400 (best 0.7422, untuned 0.7380)  225s
+T360 catboost           trial  21/40: ROC 0.7415 (best 0.7422, untuned 0.7380)  155s
+T360 catboost           trial  22/40: ROC 0.7422 (best 0.7422, untuned 0.7380)  137s
+T360 catboost           trial  23/40: ROC 0.7416 (best 0.7422, untuned 0.7380)  105s
+T360 catboost           trial  24/40: ROC 0.7417 (best 0.7422, untuned 0.7380)  121s
+T360 catboost           trial  25/40: ROC 0.7424 (best 0.7424, untuned 0.7380)  82s
+T360 catboost           trial  26/40: ROC 0.7416 (best 0.7424, untuned 0.7380)  98s
+T360 catboost           trial  27/40: ROC 0.7409 (best 0.7424, untuned 0.7380)  129s
+T360 catboost           trial  28/40: ROC 0.7409 (best 0.7424, untuned 0.7380)  48s
+T360 catboost           trial  29/40: ROC 0.7415 (best 0.7424, untuned 0.7380)  197s
+T360 catboost           trial  30/40: ROC 0.7413 (best 0.7424, untuned 0.7380)  63s
+T360 catboost           trial  31/40: ROC 0.7415 (best 0.7424, untuned 0.7380)  248s
+T360 catboost           trial  32/40: ROC 0.7421 (best 0.7424, untuned 0.7380)  112s
+T360 catboost           trial  33/40: ROC 0.7424 (best 0.7424, untuned 0.7380)  92s
+T360 catboost           trial  34/40: ROC 0.7421 (best 0.7424, untuned 0.7380)  174s
+T360 catboost           trial  35/40: ROC 0.7419 (best 0.7424, untuned 0.7380)  103s
+T360 catboost           trial  36/40: ROC 0.7411 (best 0.7424, untuned 0.7380)  47s
+T360 catboost           trial  37/40: ROC 0.7416 (best 0.7424, untuned 0.7380)  63s
+T360 catboost           trial  38/40: ROC 0.7419 (best 0.7424, untuned 0.7380)  80s
+T360 catboost           trial  39/40: ROC 0.7421 (best 0.7424, untuned 0.7380)  80s
+T360 catboost           trial  40/40: ROC 0.7417 (best 0.7424, untuned 0.7380)  62s
+T360 catboost           BEST ROC 0.7424 vs untuned 0.7380 (gain +0.0043): {'iterations': 596, 'learning_rate': 0.024069364245342076, 'depth': 10, 'l2_leaf_reg': 17.978161528881387}
+
+checkpoint         model  n_trials  untuned_roc_june  tuned_roc_june  gain_roc  untuned_pr_june  tuned_pr_june
+       T30      catboost        40            0.8660          0.8671    0.0012           0.7767         0.7784
+       T30 decision_tree        40            0.8435          0.8477    0.0043           0.7446         0.7520
+       T30        logreg        40            0.8337          0.8338    0.0001           0.7253         0.7250
+       T30    pca_logreg        40            0.8268          0.8321    0.0052           0.7107         0.7224
+       T30 random_forest        40            0.8560          0.8585    0.0025           0.7607         0.7667
+       T30       xgboost        40            0.8645          0.8669    0.0024           0.7752         0.7782
+      T360      catboost        40            0.7380          0.7424    0.0043           0.5162         0.5305
+      T360       xgboost        40            0.7421          0.7466    0.0045           0.5310         0.5383

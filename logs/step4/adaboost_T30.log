@@ -1,0 +1,21 @@
+variant: tuned
+
+=== T30: 3,344,229 development flights, LATE rate 0.1943
+T30 adaboost           [tuned] fold  7 seed 0: ROC 0.8500  PR 0.7405  lift 3.21  (400,000 train rows, 820s)
+T30 adaboost           [tuned] fold  7 seed 1: ROC 0.8505  PR 0.7415  lift 3.21  (400,000 train rows, 749s)
+T30 adaboost           [tuned] fold  7 seed 2: ROC 0.8522  PR 0.7444  lift 3.22  (400,000 train rows, 759s)
+T30 adaboost           [tuned] fold  8 seed 0: ROC 0.8419  PR 0.7121  lift 3.41  (400,000 train rows, 807s)
+T30 adaboost           [tuned] fold  8 seed 1: ROC 0.8410  PR 0.7123  lift 3.42  (400,000 train rows, 873s)
+T30 adaboost           [tuned] fold  8 seed 2: ROC 0.8445  PR 0.7170  lift 3.44  (400,000 train rows, 829s)
+T30 adaboost           [tuned] fold  9 seed 0: ROC 0.8257  PR 0.6208  lift 4.57  (400,000 train rows, 882s)
+T30 adaboost           [tuned] fold  9 seed 1: ROC 0.8263  PR 0.6252  lift 4.60  (400,000 train rows, 945s)
+T30 adaboost           [tuned] fold  9 seed 2: ROC 0.8290  PR 0.6272  lift 4.62  (400,000 train rows, 914s)
+T30 adaboost           [tuned] fold 10 seed 0: ROC 0.8195  PR 0.6102  lift 4.61  (400,000 train rows, 934s)
+T30 adaboost           [tuned] fold 10 seed 1: ROC 0.8182  PR 0.6097  lift 4.60  (400,000 train rows, 899s)
+T30 adaboost           [tuned] fold 10 seed 2: ROC 0.8214  PR 0.6126  lift 4.63  (400,000 train rows, 746s)
+T30 adaboost           [tuned] fold 11 seed 0: ROC 0.8372  PR 0.6565  lift 4.16  (400,000 train rows, 741s)
+T30 adaboost           [tuned] fold 11 seed 1: ROC 0.8420  PR 0.6634  lift 4.20  (400,000 train rows, 522s)
+T30 adaboost           [tuned] fold 11 seed 2: ROC 0.8391  PR 0.6599  lift 4.18  (400,000 train rows, 472s)
+
+checkpoint    model variant         roc_auc          pr_auc         pr_lift  runs
+       T30 adaboost   tuned 0.8359 +/- 0.0116 0.6702 +/- 0.0524 4.0054 +/- 0.6062    15

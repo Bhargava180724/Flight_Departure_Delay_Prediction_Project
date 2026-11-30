@@ -1,0 +1,73 @@
+{
+  "created": "2026-11-26 20:59:46.660218+00:00",
+  "sources": {
+    "flights": "US DOT/BTS On-Time Performance 2015, via Kaggle aakashattuluri/ml-fddp-data",
+    "weather": "Iowa Environmental Mesonet ASOS/METAR archive, downloaded 2026-11-26"
+  },
+  "rows": {
+    "features_T30.parquet": 3584609,
+    "features_T360.parquet": 3584630
+  },
+  "waterfall": {
+    "T30": {
+      "start": 5816595,
+      "not_cancelled": 5726724,
+      "has_dep_delay": 5726724,
+      "has_utc": 5726724,
+      "departed_after_T": 5726443,
+      "in_subset": 3584609
+    },
+    "T360": {
+      "start": 5816595,
+      "not_cancelled": 5726724,
+      "has_dep_delay": 5726724,
+      "has_utc": 5726724,
+      "departed_after_T": 5726724,
+      "in_subset": 3584630
+    }
+  },
+  "notes": {
+    "october_numeric_airport_ids": "mapped to IATA by matching Sep/Nov flights; 2473 rows unmapped and dropped",
+    "cancelled_with_departure_time": 3731,
+    "subset": [
+      "ATL",
+      "ORD",
+      "DFW",
+      "DEN",
+      "LAX",
+      "SFO",
+      "IAH",
+      "PHX",
+      "LAS",
+      "MSP",
+      "SEA",
+      "MCO",
+      "DTW",
+      "BOS",
+      "EWR",
+      "CLT",
+      "LGA",
+      "SLC",
+      "JFK",
+      "BWI",
+      "MDW",
+      "DCA",
+      "FLL",
+      "SAN",
+      "MIA"
+    ]
+  },
+  "versions": {
+    "python": "3.13.18",
+    "pandas": "2.3.3",
+    "numpy": "2.1.3",
+    "sklearn": "1.6.1"
+  },
+  "sha256": {
+    "features_T30.parquet": "d10be47a48efd878b691047c7be2ce015b0e31346e9b835d80413ccb38ce0bc4",
+    "features_T360.parquet": "4ca35b276283c944b2d6412e146d8cfd646c30003bcef9b0843ba06473c23013",
+    "feature_spec.json": "04965b0eb6c2d36871069631213828ad8b8d26e9fac1ab1429b87dfb48e00284",
+    "split_manifest.json": "0ac355dd02ccb5870b66d5508f0fa14d3ce5da93b858686a38c5492ceb061663",
+    "column_audit.csv": "53710bcff656bfa031a93ca13051f8f7d6a340891e9033839a0e3bf229dab21d"
+  }
+}

@@ -1,0 +1,21 @@
+variant: tuned
+
+=== T360: 3,344,247 development flights, LATE rate 0.1943
+T360 gradient_boosting  [tuned] fold  7 seed 0: ROC 0.7307  PR 0.4944  lift 2.14  (400,000 train rows, 672s)
+T360 gradient_boosting  [tuned] fold  7 seed 1: ROC 0.7317  PR 0.4974  lift 2.15  (400,000 train rows, 689s)
+T360 gradient_boosting  [tuned] fold  7 seed 2: ROC 0.7314  PR 0.4955  lift 2.15  (400,000 train rows, 668s)
+T360 gradient_boosting  [tuned] fold  8 seed 0: ROC 0.7206  PR 0.4597  lift 2.20  (400,000 train rows, 607s)
+T360 gradient_boosting  [tuned] fold  8 seed 1: ROC 0.7201  PR 0.4590  lift 2.20  (400,000 train rows, 672s)
+T360 gradient_boosting  [tuned] fold  8 seed 2: ROC 0.7195  PR 0.4589  lift 2.20  (400,000 train rows, 680s)
+T360 gradient_boosting  [tuned] fold  9 seed 0: ROC 0.7093  PR 0.3524  lift 2.59  (400,000 train rows, 640s)
+T360 gradient_boosting  [tuned] fold  9 seed 1: ROC 0.7099  PR 0.3525  lift 2.60  (400,000 train rows, 763s)
+T360 gradient_boosting  [tuned] fold  9 seed 2: ROC 0.7104  PR 0.3532  lift 2.60  (400,000 train rows, 819s)
+T360 gradient_boosting  [tuned] fold 10 seed 0: ROC 0.7031  PR 0.3471  lift 2.62  (400,000 train rows, 734s)
+T360 gradient_boosting  [tuned] fold 10 seed 1: ROC 0.7023  PR 0.3437  lift 2.60  (400,000 train rows, 837s)
+T360 gradient_boosting  [tuned] fold 10 seed 2: ROC 0.7040  PR 0.3481  lift 2.63  (400,000 train rows, 815s)
+T360 gradient_boosting  [tuned] fold 11 seed 0: ROC 0.7164  PR 0.3923  lift 2.48  (400,000 train rows, 663s)
+T360 gradient_boosting  [tuned] fold 11 seed 1: ROC 0.7159  PR 0.3942  lift 2.50  (400,000 train rows, 676s)
+T360 gradient_boosting  [tuned] fold 11 seed 2: ROC 0.7148  PR 0.3913  lift 2.48  (400,000 train rows, 638s)
+
+checkpoint             model variant         roc_auc          pr_auc         pr_lift  runs
+      T360 gradient_boosting   tuned 0.7160 +/- 0.0099 0.4093 +/- 0.0611 2.4095 +/- 0.2046    15

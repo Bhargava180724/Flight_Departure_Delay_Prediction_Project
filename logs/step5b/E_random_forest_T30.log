@@ -1,0 +1,6 @@
+T30 random_forest fold 7: 642s
+T30 random_forest fold 8: 834s
+T30 random_forest fold 9: 770s
+T30 random_forest fold 10: 782s
+T30 random_forest fold 11: 702s
+saved /home/user35/ml_project/Flight_Departure_Delay_Prediction/results/analysis/oof_models/T30_random_forest.parquet

@@ -1,0 +1,17 @@
+{
+  "model": "lightgbm",
+  "checkpoint": "T30",
+  "n_trials": 40,
+  "trial": 35,
+  "roc_auc": 0.8672752103815154,
+  "pr_auc": 0.7790560579935156,
+  "params": {
+    "n_estimators": 1150,
+    "learning_rate": 0.01548040520941834,
+    "num_leaves": 243,
+    "min_child_samples": 134,
+    "subsample": 0.6711105473746971,
+    "colsample_bytree": 0.508108390604389,
+    "reg_lambda": 0.6819120023392395
+  }
+}

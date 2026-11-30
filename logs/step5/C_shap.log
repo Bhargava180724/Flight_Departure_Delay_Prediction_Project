@@ -1,0 +1,30 @@
+
+T30 lightgbm: SHAP on 50,000 rows of fold 11
+              feature  mean_abs_shap
+     prev_arr_delay_T       0.478730
+     prev_landed_by_T       0.436668
+       turn_slack_min       0.203277
+ origin_late_rate_120       0.153990
+              AIRLINE       0.144018
+origin_mean_delay_120       0.134676
+  DESTINATION_AIRPORT       0.130713
+                MONTH       0.126183
+       ORIGIN_AIRPORT       0.111690
+             dep_hour       0.089234
+saved results/analysis/shap_importance_T30.png
+saved results/analysis/shap_dependence_T30.png
+
+T360 lightgbm: SHAP on 50,000 rows of fold 11
+              feature  mean_abs_shap
+             dep_hour       0.279276
+                MONTH       0.265188
+       turn_slack_min       0.264748
+              AIRLINE       0.153230
+  DESTINATION_AIRPORT       0.112788
+       ORIGIN_AIRPORT       0.109827
+origin_mean_delay_120       0.105664
+ origin_late_rate_120       0.099552
+   origin_dep_cnt_120       0.085006
+              wx_dwpf       0.082673
+saved results/analysis/shap_importance_T360.png
+saved results/analysis/shap_dependence_T360.png

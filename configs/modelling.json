@@ -1,0 +1,165 @@
+{
+  "_comment": "Every modelling setting lives here. Data facts (features, categoricals, checkpoints, test start, gap, evaluation folds, non-input columns) are read from the frozen files, not from this file.",
+
+  "output_dir": "results/cv",
+  "seeds": [0, 1, 2],
+
+  "tuning_fold": {
+    "name": "tune_6",
+    "valid_start": "2015-06-01T00:00:00+00:00",
+    "valid_end": "2015-07-01T00:00:00+00:00"
+  },
+
+  "tuning": {
+    "_comment": "Optuna TPE on the June fold. Same n_trials for every model. Objective: ROC-AUC on June. Keys are passed to models.build(params=...): plain keys go to the classifier, keys with '__' go to the pipeline as they are.",
+    "n_trials": 40,
+    "fixed_params": {"random_forest": {"n_jobs": 6}, "lightgbm": {"n_jobs": 6}},
+    "sampler_seed": 0,
+    "model_seed": 0,
+    "output_dir": "results/tuning",
+    "best_params_pattern": "configs/best_params_{checkpoint}.json",
+    "search_spaces": {
+      "logreg": {"C": {"type": "float", "low": 1e-3, "high": 10, "log": true}},
+      "pca_logreg": {
+        "pca__n_components": {"type": "float", "low": 0.80, "high": 0.99},
+        "C": {"type": "float", "low": 1e-3, "high": 10, "log": true}
+      },
+      "decision_tree": {
+        "max_depth": {"type": "int", "low": 4, "high": 20},
+        "min_samples_leaf": {"type": "int", "low": 50, "high": 5000, "log": true},
+        "ccp_alpha": {"type": "float", "low": 0.0, "high": 1e-3}
+      },
+      "random_forest": {
+        "n_estimators": {"type": "int", "low": 100, "high": 500},
+        "max_depth": {"type": "int", "low": 8, "high": 24},
+        "min_samples_leaf": {"type": "int", "low": 10, "high": 500, "log": true},
+        "max_features": {"type": "categorical", "choices": ["sqrt", 0.3, 0.5]}
+      },
+      "adaboost": {
+        "n_estimators": {"type": "int", "low": 50, "high": 400},
+        "learning_rate": {"type": "float", "low": 0.05, "high": 1.0, "log": true},
+        "clf__estimator__max_depth": {"type": "int", "low": 1, "high": 4}
+      },
+      "gradient_boosting": {
+        "n_estimators": {"type": "int", "low": 100, "high": 400},
+        "learning_rate": {"type": "float", "low": 0.02, "high": 0.3, "log": true},
+        "max_depth": {"type": "int", "low": 2, "high": 6},
+        "subsample": {"type": "float", "low": 0.5, "high": 1.0}
+      },
+      "xgboost": {
+        "n_estimators": {"type": "int", "low": 200, "high": 1500},
+        "learning_rate": {"type": "float", "low": 0.01, "high": 0.2, "log": true},
+        "max_depth": {"type": "int", "low": 4, "high": 10},
+        "min_child_weight": {"type": "float", "low": 1, "high": 200, "log": true},
+        "subsample": {"type": "float", "low": 0.5, "high": 1.0},
+        "colsample_bytree": {"type": "float", "low": 0.5, "high": 1.0},
+        "reg_lambda": {"type": "float", "low": 1e-3, "high": 10, "log": true}
+      },
+      "lightgbm": {
+        "n_estimators": {"type": "int", "low": 200, "high": 1500},
+        "learning_rate": {"type": "float", "low": 0.01, "high": 0.2, "log": true},
+        "num_leaves": {"type": "int", "low": 31, "high": 511, "log": true},
+        "min_child_samples": {"type": "int", "low": 20, "high": 1000, "log": true},
+        "subsample": {"type": "float", "low": 0.5, "high": 1.0},
+        "colsample_bytree": {"type": "float", "low": 0.5, "high": 1.0},
+        "reg_lambda": {"type": "float", "low": 1e-3, "high": 10, "log": true}
+      },
+      "catboost": {
+        "iterations": {"type": "int", "low": 300, "high": 1500},
+        "learning_rate": {"type": "float", "low": 0.02, "high": 0.2, "log": true},
+        "depth": {"type": "int", "low": 4, "high": 10},
+        "l2_leaf_reg": {"type": "float", "low": 1.0, "high": 30, "log": true}
+      }
+    }
+  },
+
+  "analysis": {
+    "_comment": "Settings of the Step 5 analyses (analysis/*.py, run_ablation.py). Development data only.",
+    "top_models": 3,
+    "seed": 0,
+    "calibration_fraction": 0.15,
+    "calibration_bins": 10,
+    "shap_sample_rows": 50000,
+    "shap_fold": "11",
+    "shap_dependence_features": ["prev_arr_delay_T", "dep_hour", "origin_dep_cnt_120", "origin_late_rate_120"],
+    "drift_recent_days": 90,
+    "pca_variances": [0.80, 0.90, 0.95, 0.99],
+    "imbalance_models": ["logreg", "lightgbm"]
+  },
+
+  "final": {
+    "_comment": "Step 7 (run_final.py). The test period is scored once, after every choice is fixed.",
+    "output_dir": "results/final",
+    "bootstrap_resamples": 1000,
+    "bootstrap_seed": 0
+  },
+
+  "preprocessing": {
+    "numeric_impute_strategy": "median",
+    "add_missing_indicators": true,
+    "missing_category": "missing",
+    "onehot_min_frequency": 100,
+    "target_encode_columns": ["DESTINATION_AIRPORT"],
+    "target_encode_folds": 5
+  },
+
+  "feature_groups": {
+    "schedule": ["dep_hour", "dow", "MONTH", "AIRLINE", "ORIGIN_AIRPORT", "DESTINATION_AIRPORT",
+                 "DISTANCE", "SCHEDULED_TIME", "origin_sched_deps_hr", "turn_slack_min"],
+    "aircraft": ["prev_landed_by_T", "prev_arr_delay_T"],
+    "airport_load": ["origin_dep_cnt_120", "origin_late_rate_120", "origin_mean_delay_120"],
+    "weather": ["wx_tmpf", "wx_dwpf", "wx_relh", "wx_drct", "wx_sknt", "wx_gust", "wx_vsby",
+                "wx_p01i", "wx_skyc1", "wx_age_min"]
+  },
+
+  "models": {
+    "majority": {
+      "prep": "none", "uses_seed": false, "train_subsample": null,
+      "params": {"strategy": "prior"}
+    },
+    "logreg": {
+      "prep": "linear", "train_subsample": null,
+      "params": {"C": 1.0, "max_iter": 2000}
+    },
+    "pca_logreg": {
+      "prep": "linear", "train_subsample": null,
+      "pca": {"n_components": 0.95},
+      "params": {"C": 1.0, "max_iter": 2000}
+    },
+    "decision_tree": {
+      "prep": "tree", "train_subsample": null,
+      "params": {"max_depth": 10, "min_samples_leaf": 500, "ccp_alpha": 0.0}
+    },
+    "random_forest": {
+      "prep": "tree", "train_subsample": 1000000,
+      "params": {"n_estimators": 300, "max_depth": 18, "min_samples_leaf": 50,
+                 "max_features": "sqrt", "n_jobs": -1}
+    },
+    "adaboost": {
+      "prep": "tree", "train_subsample": 400000,
+      "base_estimator": {"max_depth": 3},
+      "params": {"n_estimators": 200, "learning_rate": 0.5}
+    },
+    "gradient_boosting": {
+      "prep": "tree", "train_subsample": 400000,
+      "params": {"n_estimators": 200, "max_depth": 4, "learning_rate": 0.1, "subsample": 0.8}
+    },
+    "xgboost": {
+      "prep": "native", "train_subsample": null,
+      "params": {"n_estimators": 600, "learning_rate": 0.05, "max_depth": 7, "subsample": 0.8,
+                 "colsample_bytree": 0.8, "tree_method": "hist", "enable_categorical": true,
+                 "max_cat_to_onehot": 1, "eval_metric": "logloss", "n_jobs": -1, "device": "cuda"}
+    },
+    "lightgbm": {
+      "prep": "native", "train_subsample": null,
+      "params": {"n_estimators": 600, "learning_rate": 0.05, "num_leaves": 127,
+                 "min_child_samples": 200, "subsample": 0.8, "subsample_freq": 1,
+                 "colsample_bytree": 0.8, "n_jobs": -1, "verbose": -1}
+    },
+    "catboost": {
+      "prep": "catboost", "train_subsample": null,
+      "params": {"iterations": 600, "learning_rate": 0.08, "depth": 8, "thread_count": -1, "task_type": "GPU",
+                 "verbose": 0, "allow_writing_files": false}
+    }
+  }
+}

@@ -1,0 +1,64 @@
+tuning ['adaboost'] on ['T30']: 40 trials per model, TPE seed 0
+
+=== T30: fold tune_6, train until 2015-05-31 (1,445,362 rows), validate 2015-06-01..2015-07-01 (309,988 rows)
+T30 adaboost           untuned June: ROC 0.8492  PR 0.7469  (316s)
+T30 adaboost           trial   1/40: ROC 0.8469 (best 0.8469, untuned 0.8492)  355s
+T30 adaboost           trial   2/40: ROC 0.8474 (best 0.8474, untuned 0.8492)  312s
+T30 adaboost           trial   3/40: ROC 0.8523 (best 0.8523, untuned 0.8492)  317s
+T30 adaboost           trial   4/40: ROC 0.8473 (best 0.8523, untuned 0.8492)  217s
+T30 adaboost           trial   5/40: ROC 0.8380 (best 0.8523, untuned 0.8492)  186s
+T30 adaboost           trial   6/40: ROC 0.8422 (best 0.8523, untuned 0.8492)  350s
+T30 adaboost           trial   7/40: ROC 0.8535 (best 0.8535, untuned 0.8492)  1364s
+T30 adaboost           trial   8/40: ROC 0.8507 (best 0.8535, untuned 0.8492)  1372s
+T30 adaboost           trial   9/40: ROC 0.8307 (best 0.8535, untuned 0.8492)  118s
+T30 adaboost           trial  10/40: ROC 0.8453 (best 0.8535, untuned 0.8492)  840s
+T30 adaboost           trial  11/40: ROC 0.8272 (best 0.8535, untuned 0.8492)  358s
+T30 adaboost           trial  12/40: ROC 0.8538 (best 0.8538, untuned 0.8492)  1397s
+T30 adaboost           trial  13/40: ROC 0.8506 (best 0.8538, untuned 0.8492)  1101s
+T30 adaboost           trial  14/40: ROC 0.8538 (best 0.8538, untuned 0.8492)  552s
+T30 adaboost           trial  15/40: ROC 0.8512 (best 0.8538, untuned 0.8492)  410s
+T30 adaboost           trial  16/40: ROC 0.8488 (best 0.8538, untuned 0.8492)  362s
+T30 adaboost           trial  17/40: ROC 0.8502 (best 0.8538, untuned 0.8492)  571s
+T30 adaboost           trial  18/40: ROC 0.8468 (best 0.8538, untuned 0.8492)  188s
+T30 adaboost           trial  19/40: ROC 0.8521 (best 0.8538, untuned 0.8492)  515s
+T30 adaboost           trial  20/40: ROC 0.8493 (best 0.8538, untuned 0.8492)  520s
+T30 adaboost           trial  21/40: ROC 0.8507 (best 0.8538, untuned 0.8492)  777s
+T30 adaboost           trial  22/40: ROC 0.8527 (best 0.8538, untuned 0.8492)  749s
+T30 adaboost           trial  23/40: ROC 0.8530 (best 0.8538, untuned 0.8492)  855s
+T30 adaboost           trial  24/40: ROC 0.8507 (best 0.8538, untuned 0.8492)  445s
+T30 adaboost           trial  25/40: ROC 0.8503 (best 0.8538, untuned 0.8492)  518s
+T30 adaboost           trial  26/40: ROC 0.8490 (best 0.8538, untuned 0.8492)  174s
+T30 adaboost           trial  27/40: ROC 0.8528 (best 0.8538, untuned 0.8492)  701s
+T30 adaboost           trial  28/40: ROC 0.8533 (best 0.8538, untuned 0.8492)  492s
+T30 adaboost           trial  29/40: ROC 0.8506 (best 0.8538, untuned 0.8492)  730s
+tuning ['adaboost'] on ['T30']: 40 trials per model, TPE seed 0
+
+=== T30: fold tune_6, train until 2015-05-31 (1,445,362 rows), validate 2015-06-01..2015-07-01 (309,988 rows)
+T30 adaboost           trial  33/40: ROC 0.8471 (best 0.8538, untuned 0.8492)  1113s
+T30 adaboost           trial  32/40: ROC 0.8496 (best 0.8538, untuned 0.8492)  1143s
+T30 adaboost           trial  31/40: ROC 0.8525 (best 0.8538, untuned 0.8492)  1328s
+T30 adaboost           trial  34/40: ROC 0.8456 (best 0.8538, untuned 0.8492)  525s
+T30 adaboost           trial  35/40: ROC 0.8513 (best 0.8538, untuned 0.8492)  1083s
+T30 adaboost           trial  36/40: ROC 0.8526 (best 0.8538, untuned 0.8492)  919s
+T30 adaboost           trial  37/40: ROC 0.8512 (best 0.8538, untuned 0.8492)  960s
+T30 adaboost           trial  39/40: ROC 0.8523 (best 0.8538, untuned 0.8492)  850s
+T30 adaboost           trial  38/40: ROC 0.8529 (best 0.8538, untuned 0.8492)  1094s
+T30 adaboost           trial  40/40: ROC 0.8527 (best 0.8538, untuned 0.8492)  715s
+T30 adaboost           trial  41/40: ROC 0.8527 (best 0.8538, untuned 0.8492)  750s
+T30 adaboost           BEST ROC 0.8538 vs untuned 0.8492 (gain +0.0046): {'n_estimators': 316, 'learning_rate': 0.9379618297567948, 'clf__estimator__max_depth': 4}
+
+checkpoint         model  n_trials  untuned_roc_june  tuned_roc_june  gain_roc  untuned_pr_june  tuned_pr_june
+       T30      adaboost        40            0.8492          0.8538    0.0046           0.7469         0.7582
+       T30      catboost        40            0.8660          0.8671    0.0012           0.7767         0.7784
+       T30 decision_tree        40            0.8435          0.8477    0.0043           0.7446         0.7520
+       T30      lightgbm        40            0.8654          0.8673    0.0019           0.7770         0.7791
+       T30        logreg        40            0.8337          0.8338    0.0001           0.7253         0.7250
+       T30    pca_logreg        40            0.8268          0.8321    0.0052           0.7107         0.7224
+       T30 random_forest        40            0.8560          0.8585    0.0025           0.7607         0.7667
+       T30       xgboost        40            0.8645          0.8669    0.0024           0.7752         0.7782
+      T360      adaboost        40            0.7206          0.7263    0.0057           0.5024         0.5081
+      T360      catboost        40            0.7380          0.7424    0.0043           0.5162         0.5305
+      T360 decision_tree        40            0.7087          0.7139    0.0052           0.4865         0.4927
+      T360        logreg        40            0.6587          0.6617    0.0030           0.3909         0.3945
+      T360    pca_logreg        40            0.6460          0.6616    0.0156           0.3744         0.3977
+      T360       xgboost        40            0.7421          0.7466    0.0045           0.5310         0.5383

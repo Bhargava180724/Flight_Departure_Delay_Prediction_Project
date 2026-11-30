@@ -1,0 +1,24 @@
+T30 lightgbm fold  7: ROC expanding 0.8661 vs last-90d 0.8647
+T30 lightgbm fold  8: ROC expanding 0.8600 vs last-90d 0.8589
+T30 lightgbm fold  9: ROC expanding 0.8430 vs last-90d 0.8404
+T30 lightgbm fold 10: ROC expanding 0.8388 vs last-90d 0.8355
+T30 lightgbm fold 11: ROC expanding 0.8563 vs last-90d 0.8520
+saved results/analysis/drift_T30.png
+checkpoint    model fold  n_train_expanding  n_train_recent  roc_expanding  roc_recent  pr_expanding  pr_recent  roc_diff_recent_minus_expanding
+       T30 lightgbm    7            1754119          908668         0.8661      0.8647        0.7665     0.7651                          -0.0014
+       T30 lightgbm    8            2076332          919732         0.8600      0.8589        0.7437     0.7423                          -0.0011
+       T30 lightgbm    9            2394269          929461         0.8430      0.8404        0.6516     0.6481                          -0.0026
+       T30 lightgbm   10            2685514          910661         0.8388      0.8355        0.6447     0.6406                          -0.0033
+       T30 lightgbm   11            2991341          894530         0.8563      0.8520        0.6903     0.6842                          -0.0043
+T360 lightgbm fold  7: ROC expanding 0.7432 vs last-90d 0.7416
+T360 lightgbm fold  8: ROC expanding 0.7369 vs last-90d 0.7354
+T360 lightgbm fold  9: ROC expanding 0.7259 vs last-90d 0.7224
+T360 lightgbm fold 10: ROC expanding 0.7189 vs last-90d 0.7143
+T360 lightgbm fold 11: ROC expanding 0.7295 vs last-90d 0.7184
+saved results/analysis/drift_T360.png
+checkpoint    model fold  n_train_expanding  n_train_recent  roc_expanding  roc_recent  pr_expanding  pr_recent  roc_diff_recent_minus_expanding
+      T360 lightgbm    7            1754133          908671         0.7432      0.7416        0.5081     0.5052                          -0.0016
+      T360 lightgbm    8            2076348          919735         0.7369      0.7354        0.4831     0.4816                          -0.0015
+      T360 lightgbm    9            2394285          929464         0.7259      0.7224        0.3702     0.3656                          -0.0035
+      T360 lightgbm   10            2685530          910663         0.7189      0.7143        0.3687     0.3585                          -0.0046
+      T360 lightgbm   11            2991357          894530         0.7295      0.7184        0.4079     0.3912                          -0.0111

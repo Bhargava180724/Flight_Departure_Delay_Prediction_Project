@@ -1,0 +1,23 @@
+OK   sha256 features_T30.parquet
+OK   sha256 features_T360.parquet
+OK   sha256 feature_spec.json
+OK   sha256 split_manifest.json
+OK   sha256 column_audit.csv
+OK   features_T30.parquet: rows
+OK   features_T30.parquet: split counts
+OK   features_T30.parquet: test flights
+OK   features_T30.parquet: test start
+OK   features_T30.parquet: features present
+OK   features_T30.parquet: LATE == delay>=15
+OK   features_T30.parquet: wx_age_min >= 0
+OK   features_T30.parquet: T = sched - lead
+OK   features_T360.parquet: rows
+OK   features_T360.parquet: split counts
+OK   features_T360.parquet: test flights
+OK   features_T360.parquet: test start
+OK   features_T360.parquet: features present
+OK   features_T360.parquet: LATE == delay>=15
+OK   features_T360.parquet: wx_age_min >= 0
+OK   features_T360.parquet: T = sched - lead
+
+ALL CHECKS PASSED

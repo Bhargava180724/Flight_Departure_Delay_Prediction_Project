@@ -1,0 +1,6 @@
+,all flights,flights every model gets wrong
+late rate,0.17462508660688192,0.7543242195841473
+share with previous leg not landed by T,0.10566991859774018,0.21864298199131596
+mean departure hour,13.455901910112729,13.95293382579742
+median distance (miles),733.0,728.0
+share departing 00:00-06:59,0.061484154634740606,0.04081019305752181

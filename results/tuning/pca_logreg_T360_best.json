@@ -1,0 +1,12 @@
+{
+  "model": "pca_logreg",
+  "checkpoint": "T360",
+  "n_trials": 40,
+  "trial": 15,
+  "roc_auc": 0.661647100191442,
+  "pr_auc": 0.39765435942961735,
+  "params": {
+    "pca__n_components": 0.9893572555480543,
+    "C": 0.001347350238339561
+  }
+}

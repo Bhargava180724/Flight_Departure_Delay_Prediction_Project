@@ -1,0 +1,17 @@
+{
+  "model": "xgboost",
+  "checkpoint": "T360",
+  "n_trials": 40,
+  "trial": 38,
+  "roc_auc": 0.7466424273674513,
+  "pr_auc": 0.538250783653803,
+  "params": {
+    "n_estimators": 887,
+    "learning_rate": 0.010066647918320461,
+    "max_depth": 10,
+    "min_child_weight": 75.35261881886058,
+    "subsample": 0.6200258185853166,
+    "colsample_bytree": 0.6013781485601658,
+    "reg_lambda": 0.05868575785182282
+  }
+}

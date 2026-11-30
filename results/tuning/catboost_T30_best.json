@@ -1,0 +1,14 @@
+{
+  "model": "catboost",
+  "checkpoint": "T30",
+  "n_trials": 40,
+  "trial": 32,
+  "roc_auc": 0.8671244355574367,
+  "pr_auc": 0.7784073114918947,
+  "params": {
+    "iterations": 1480,
+    "learning_rate": 0.036615446607277904,
+    "depth": 10,
+    "l2_leaf_reg": 18.339645236330764
+  }
+}
